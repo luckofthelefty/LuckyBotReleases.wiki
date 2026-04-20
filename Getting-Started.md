@@ -76,8 +76,8 @@ In the alert editor, click the **Test** button in the top bar. This plays the al
 
 ## Where to go from here
 
-- [Overlays](overlays.md) - manage multiple overlays, export and import
-- [Alerts and Variants](alerts-and-variants.md) - conditions, variants, match modes
-- [Visual Editor](visual-editor.md) - layers, animations, and the canvas
-- [Queues](queues.md) - control how alerts are ordered and timed
-- [Activity Feed](activity-feed.md) - view and replay stream events
+- [[Overlays]] - manage multiple overlays, export and import
+- [[Alerts-and-Variants|Alerts and Variants]] - conditions, variants, match modes
+- [[Visual-Editor|Visual Editor]] - layers, animations, and the canvas
+- [[Queues]] - control how alerts are ordered and timed
+- [[Activity-Feed|Activity Feed]] - view stream events

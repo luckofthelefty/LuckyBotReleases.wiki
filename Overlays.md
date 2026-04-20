@@ -23,7 +23,7 @@ After picking a type, give the overlay a name and click **Create**.
 
 Basic overlays use the visual alert editor. You add alerts to the overlay, each alert has layers (text, image, video, etc.), and each layer has animation settings. The canvas is a fixed size that maps directly to your OBS browser source size.
 
-See [Visual Editor](visual-editor.md) for details.
+See [[Visual-Editor|Visual Editor]] for details.
 
 ### Advanced
 
@@ -40,7 +40,7 @@ BEACON.on('Twitch.Follow', (data) => {
 BEACON.on('*', (type, data) => {});
 ```
 
-See [Advanced Editor](advanced-editor.md) for details.
+See [[Advanced-Editor|Advanced Editor]] for details.
 
 ---
 
@@ -52,7 +52,7 @@ From the card you can:
 
 - **Enable or disable** the overlay with the toggle. Disabled overlays still load but will not receive or play alerts.
 - **Rename** with the pencil icon.
-- **Assign a queue** using the queue dropdown. This controls how alerts from this overlay are queued up. See [Queues](queues.md).
+- **Assign a queue** using the queue dropdown. This controls how alerts from this overlay are queued up. See [[Queues]].
 - **Copy the URL** to use in OBS.
 - **Export** the overlay as a `.beacon` file.
 - **Delete** the overlay (requires two clicks to confirm).

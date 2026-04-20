@@ -16,7 +16,7 @@ From the top bar, set:
 - **Duration** - how long the alert plays in milliseconds
 - **Queue behavior** - whether this alert goes into the queue or fires immediately
 
-Then build the alert using the canvas and layers. See [Visual Editor](visual-editor.md) for details.
+Then build the alert using the canvas and layers. See [[Visual-Editor|Visual Editor]] for details.
 
 ### Enabling and disabling alerts
 
@@ -79,4 +79,4 @@ Options:
 - Delay in seconds before TTS plays
 - Option to announce the action name before the message
 
-TTS requires a StreamElements account. See [Settings](settings.md) to configure it.
+TTS requires a StreamElements account. See [[Settings]] to configure it.
