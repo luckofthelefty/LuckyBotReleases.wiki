@@ -20,7 +20,7 @@ Each row in the feed shows:
 - The event type as a colored badge (Follow, Sub, Raid, etc.)
 - The viewer's display name
 - A summary of the event details (tier, months, amount, message, etc.)
-- The time the event arrived
+- How long ago the event arrived (e.g. `3m ago`), refreshed automatically
 
 Click the chevron on the right of any row to expand it and see the full event data. All fields from the Streamer.bot payload are shown as key/value pairs. Nested objects are flattened with dot notation, for example `user.name`.
 
@@ -63,6 +63,14 @@ Customizations are saved to your browser's local storage and persist between ses
 
 ---
 
+## Replaying events
+
+Click **Replay** on any expanded event row to send that event through your overlays as if it had just arrived live from Streamer.bot. All overlays in your workspace will process the event, evaluate variant conditions, and queue any matching alerts.
+
+This is useful for testing alert configurations without waiting for a real event. The button label briefly changes to **Fired** to confirm the event was dispatched.
+
+---
+
 ## Alert queue controls
 
 Below the event feed there is an **Alert Queues** panel. This lets you monitor and control your alert queues without leaving the activity feed.
@@ -75,6 +83,27 @@ Global controls (apply to all queues at once):
 - **Mute TTS / Unmute TTS** - silences or restores text-to-speech across all queues.
 
 Expand the panel with the arrow to see per-queue controls. Each row shows the queue name, blocking/non-blocking status, which overlays are assigned (and whether they are loaded in OBS), the currently playing alert, and how many are waiting. The same pause, skip, clear, and mute controls are available per queue.
+
+---
+
+## OBS browser dock
+
+You can add the Activity Feed as a browser dock in OBS so it stays visible while you stream without taking up space in the main Beacon window.
+
+1. Open the Activity Feed in Beacon.
+2. Click the dock icon in the top right of the header.
+3. The dock URL is copied to your clipboard.
+4. In OBS, go to **View > Docks > Custom Browser Docks**, add a new dock, and paste the URL.
+
+The URL includes a token so OBS can load the feed without needing to log in. The feed in dock mode behaves identically to the pop-out window - same event list, same tabs, same connection.
+
+If you need to invalidate an existing dock URL (for example if you shared it accidentally), you can regenerate your token from the Activity Feed settings. The old URL will stop working immediately.
+
+---
+
+## Pop-out window
+
+Click the pop-out icon in the header to open the feed in a separate Electron window. The pop-out includes the alert queue toolbar at the top so you can pause, skip, clear, and mute alerts without switching back to the main window.
 
 ---
 
