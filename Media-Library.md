@@ -36,4 +36,4 @@ Each file card has a **Copy URL** button. Use this to paste the file path into a
 
 ## Deleting files
 
-Click the delete icon on a file card. Before the file is removed, Beacon checks whether it is referenced by any alerts and shows you a list of where it is being used. You can still delete it even if it is in use, but the alerts referencing it will no longer display that file.
+Click the delete icon on a file card. Before the file is removed, LuckyBot checks whether it is referenced by any alerts and shows you a list of where it is being used. You can still delete it even if it is in use, but the alerts referencing it will no longer display that file.

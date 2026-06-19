@@ -1,14 +1,14 @@
 # Activity Feed
 
-The activity feed shows every event that comes in from Streamer.bot in real time. You can use it to monitor what is happening on your stream and check event data for building alert conditions.
+The activity feed shows your stream events in real time. Use it to monitor what is happening and to check event data when building alert conditions.
+
+Events come from whichever sources are active: Twitch directly through your login, plus Streamer.bot if you have it connected. When both deliver the same event, the feed shows one entry, not a duplicate. See [[Event-Sources|Event Sources]].
 
 ---
 
-## Connecting
+## Streamer.bot connection
 
-The feed connects to Streamer.bot over a local WebSocket at `ws://127.0.0.1:8080` by default. If your Streamer.bot WebSocket server is on a different port, you can change the URL in the connection settings panel.
-
-The connection status indicator at the top shows whether the feed is currently connected. To change the URL, click the gear icon at the top right of the page and enter the new address, then click **Reconnect**.
+If you connect Streamer.bot, the feed also shows its events. It connects over a local WebSocket at `ws://127.0.0.1:8080` by default. To change the address, click the gear icon at the top right, enter the new address, then click **Reconnect**. The status indicator shows whether Streamer.bot is connected. Twitch events still appear whether or not Streamer.bot is connected.
 
 ---
 
@@ -22,7 +22,7 @@ Each row in the feed shows:
 - A summary of the event details (tier, months, amount, message, etc.)
 - How long ago the event arrived (e.g. `3m ago`), refreshed automatically
 
-Click the chevron on the right of any row to expand it and see the full event data. All fields from the Streamer.bot payload are shown as key/value pairs. Nested objects are flattened with dot notation, for example `user.name`.
+Click the chevron on the right of any row to expand it and see the full event data. All fields from the event payload are shown as key/value pairs. Nested objects are flattened with dot notation, for example `user.name`.
 
 ---
 
@@ -65,7 +65,7 @@ Customizations are saved to your browser's local storage and persist between ses
 
 ## Replaying events
 
-Click **Replay** on any expanded event row to send that event through your overlays as if it had just arrived live from Streamer.bot. All overlays in your workspace will process the event, evaluate variant conditions, and queue any matching alerts.
+Click **Replay** on any expanded event row to send that event through your overlays as if it had just arrived live. All overlays in your workspace will process the event, evaluate variant conditions, and queue any matching alerts.
 
 This is useful for testing alert configurations without waiting for a real event. The button label briefly changes to **Fired** to confirm the event was dispatched.
 
@@ -88,9 +88,9 @@ Expand the panel with the arrow to see per-queue controls. Each row shows the qu
 
 ## OBS browser dock
 
-You can add the Activity Feed as a browser dock in OBS so it stays visible while you stream without taking up space in the main Beacon window.
+You can add the Activity Feed as a browser dock in OBS so it stays visible while you stream without taking up space in the main LuckyBot window.
 
-1. Open the Activity Feed in Beacon.
+1. Open the Activity Feed in LuckyBot.
 2. Click the dock icon in the top right of the header.
 3. The dock URL is copied to your clipboard.
 4. In OBS, go to **View > Docks > Custom Browser Docks**, add a new dock, and paste the URL.

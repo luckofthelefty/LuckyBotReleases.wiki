@@ -8,12 +8,11 @@ The visual editor is the main way to build alerts in a basic overlay. It has thr
 
 - **Back button** - returns to the overlay page
 - **Alert name** - click to rename
-- **Event type** - the Streamer.bot event that triggers this alert (only on parent alerts, not variants)
+- **Event type** - the event that triggers this alert (only on parent alerts, not variants). Pick from the Twitch, Streamer.bot, or Cloud tab. See [[Event-Sources|Event Sources]].
 - **Queue behavior** - whether this alert joins the queue or plays immediately
 - **Duration** - how long the alert plays in milliseconds
 - **Canvas size** - resize the canvas
 - **Zoom** - zoom the canvas in or out. The toolbar, labels, and resize handles stay the same visual size regardless of zoom level.
-- **Streamer.bot status** - a dot that shows whether the app is connected to Streamer.bot
 - **Test** - plays the alert immediately using sample data so you can preview it in OBS
 - **Ghost outlines** - toggle showing faint outlines of other alerts on the same overlay. Useful for aligning things.
 - **Save** - saves all changes. The button shows "Unsaved changes" when there is something to save. Ctrl+S also works.
@@ -28,7 +27,7 @@ The layers panel on the left lists every box on the canvas for this alert. Layer
 
 Click one of the add buttons at the top of the panel to add a new layer. Available types:
 
-- **Text** - a text box. Supports variable placeholders from event data.
+- **Text** - a text box. Supports `{{variable}}` placeholders from event data.
 - **Image** - a static image from a URL or the media library
 - **Video** - a video file, plays during the alert
 - **GIF** - an animated GIF
@@ -91,13 +90,16 @@ The properties panel on the right shows the settings for the selected layer.
 
 ### Animations
 
-Each layer can have a show animation (plays when the alert starts) and a hide animation (plays before the alert ends).
+Layers can be animated two ways.
 
-For each animation you can set:
-- Type (fade, slide, scale, etc.)
+Simple show and hide animations: each layer can have a show animation (plays when the alert starts) and a hide animation (plays before the alert ends). For each you can set:
+
+- Type (fade, slide, scale, and so on)
 - Direction
 - Duration in milliseconds
 - Delay in milliseconds
+
+Keyframe timeline: for precise motion, a layer can be animated with keyframes on a timeline. Add keyframes at points in time and the editor interpolates between them, with an easing picker per keyframe. Entrance and exit presets (fade and the slide directions) generate the keyframes for you as a starting point. Scrub the timeline to preview, and a layer animates whenever it has two or more keyframes.
 
 ### Text layers
 

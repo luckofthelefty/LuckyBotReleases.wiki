@@ -17,26 +17,28 @@ The live preview on the right updates 500ms after you stop typing.
 
 ---
 
-## The BEACON API
+## The overlay API
 
-When your overlay loads in OBS, a `BEACON` global is injected automatically. Use it to listen for Streamer.bot events.
+When your overlay loads in OBS, a `LUCKYBOT` global is injected automatically. Use it to listen for events. `BEACON` is kept as an alias, so older overlays that call `BEACON` still work.
+
+Events arrive from whichever sources are active: Twitch directly, Streamer.bot, or Cloud. See [[Event-Sources|Event Sources]].
 
 ```js
 // Listen for a specific event
-BEACON.on('Twitch.Follow', (data) => {
+LUCKYBOT.on('Twitch.Follow', (data) => {
   console.log(data.user, 'followed');
 });
 
 // Listen for all events
-BEACON.on('*', (type, data) => {
+LUCKYBOT.on('*', (type, data) => {
   console.log(type, data);
 });
 
 // Stop listening
-BEACON.off();
+LUCKYBOT.off();
 ```
 
-`BEACON.config` contains metadata about the overlay:
+`LUCKYBOT.config` contains metadata about the overlay:
 
 ```js
 {
@@ -48,7 +50,7 @@ BEACON.off();
 }
 ```
 
-If you have defined fields (see below), their current values are available in `BEACON.fieldData`.
+If you have defined fields (see below), their current values are available in `LUCKYBOT.fieldData`.
 
 ---
 

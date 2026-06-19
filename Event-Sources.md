@@ -6,12 +6,14 @@ LuckyBot reacts to events on your stream, such as follows, subs, raids, cheers, 
 
 ## Twitch (built in)
 
-This is the default and needs nothing beyond your Twitch login. When you log in, LuckyBot connects directly to Twitch and receives:
+This is the default and needs nothing beyond your Twitch login. Every Twitch event and action works through your login alone. Streamer.bot is never required for Twitch. When you log in, LuckyBot connects directly to Twitch and receives:
 
 - Follows, subscriptions, resubs, gift subs, and gift bombs
 - Cheers
 - Raids
 - Channel point redemptions
+- Power-Ups (gigantify an emote, message effect, celebration)
+- Watch streaks
 - Hype train, polls, and predictions
 - Stream online and offline, and channel info updates
 - Chat messages and chat notifications
@@ -24,16 +26,16 @@ A few permissions are requested at login so the app can read these events and ac
 
 ## Streamer.bot (optional)
 
-[Streamer.bot](https://streamer.bot) is a separate local app some streamers already run. LuckyBot connects to it over a local WebSocket, by default at `127.0.0.1:8080`. Add it if you want:
+[Streamer.bot](https://streamer.bot) is a separate local app some streamers already run. It is optional. Every Twitch feature works without it. Add it only if you want one of these:
 
-- Sending chat from a separate bot account
+- Sending chat from a separate bot account, rather than as yourself
 - YouTube events
-- A few Streamer.bot only events such as watch streaks and Power-Ups
-- Streamer.bot as your event source if you prefer it
+- Non-Twitch sources such as tips routed through Streamer.bot
+- Using Streamer.bot as your event source if you already run it
 
 To enable it, open Streamer.bot and go to **Servers/Clients > WebSocket Server** and make sure it is running. Then set the address in LuckyBot under [[Settings]] > Connections if it differs from the default.
 
-If Streamer.bot is connected, LuckyBot uses it as the source for the events it provides and does not also fire the built-in Twitch copy, so there are no duplicate alerts. Existing Streamer.bot alert setups keep working exactly as before.
+If Streamer.bot is connected, LuckyBot uses it as the source for the events it provides and does not also fire the built-in Twitch copy, so there are no duplicate alerts or cards. Existing Streamer.bot setups keep working exactly as before.
 
 ---
 
