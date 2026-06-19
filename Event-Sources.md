@@ -11,7 +11,7 @@ This is the default and needs nothing beyond your Twitch login. When you log in,
 - Follows, subscriptions, resubs, gift subs, and gift bombs
 - Cheers
 - Raids
-- Channel point redemptions, including Highlight My Message
+- Channel point redemptions
 - Hype train, polls, and predictions
 - Stream online and offline, and channel info updates
 - Chat messages and chat notifications
