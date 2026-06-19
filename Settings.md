@@ -1,33 +1,56 @@
 # Settings
 
+The Settings page is organized into tabs: Connections, Audio, Appearance, and System. The System tab is only shown in the desktop app.
+
+---
+
+## Connections
+
+### Twitch
+
+Log in with your Twitch account, or log out. Your login is what lets LuckyBot read your events and chat and act on your behalf. If a new feature needs a permission you have not granted yet, log out and back in to refresh it.
+
+### Streamer.bot
+
+Set the WebSocket address LuckyBot uses to reach Streamer.bot, by default `ws://127.0.0.1:8080`, and a password if your Streamer.bot server requires one. This is optional. See [[Event-Sources|Event Sources]].
+
+### OBS Studio
+
+Connect to OBS over its WebSocket so LuckyBot can switch scenes, toggle sources, control audio, and start or stop the stream and recording. Enter the OBS WebSocket address and password from OBS under **Tools > WebSocket Server Settings**.
+
+### LuckyBot Cloud
+
+Connect with a token to receive events through the cloud and to use the mobile deck. This is optional.
+
+---
+
+## Audio
+
+### Text-to-speech
+
+TTS is powered by a free StreamElements account.
+
+1. Go to [streamelements.com](https://streamelements.com) and log in.
+2. Find your JWT token in your account settings.
+3. Paste the full JWT into the token field and save.
+
+LuckyBot uses only the token needed to play TTS. Once configured, the section confirms your StreamElements display name. TTS can then be enabled per alert in the alert editor. See [[Alerts-and-Variants|Alerts and Variants]].
+
 ---
 
 ## Appearance
 
-The Appearance section lets you choose a color theme for the dashboard. Click any theme card to apply it. The change takes effect immediately.
+Choose a color theme for the dashboard. Click any theme card to apply it. The change takes effect immediately.
 
 ---
 
-## StreamElements TTS
+## System
 
-Text-to-speech in Beacon Alerts is powered by StreamElements. To set it up, you need a free StreamElements account.
+These options are only in the desktop app.
 
-1. Go to [streamelements.com](https://streamelements.com) and log in.
-2. Find your JWT token in your account settings.
-3. Paste the full JWT into the token field in Settings and click Save.
+- **Startup** - control whether LuckyBot launches with Windows.
+- **App** - open the data folder where LuckyBot stores its database and settings, check for updates manually, and export every overlay as `.beacon` files.
+- **Backups** - manage local backups of your data.
+- **Diagnostics logs** - access logs that help troubleshoot issues on your machine.
 
-Beacon extracts only the `authToken` claim from the JWT. The full token is not stored. Your credentials stay on your device.
-
-Once configured, the section shows a confirmation with your StreamElements display name. TTS can then be enabled per alert in the alert editor.
-
----
-
-## App settings
-
-These options are only available in the desktop app.
-
-**Open data folder** - opens the folder where Beacon Alerts stores its database and app data. Useful if you need to back up or move your data.
-
-**Check for updates** - manually checks for a new version. The app also checks automatically on startup. If an update is available, it will download in the background and prompt you to restart when it is ready.
-
-**Export all overlays** - downloads every overlay as a separate `.beacon` file. Each file is saved to your downloads folder. You can use these files to back up your work or move overlays to another machine.
+LuckyBot also checks for updates automatically and installs them in the background, prompting you to restart when an update is ready.
