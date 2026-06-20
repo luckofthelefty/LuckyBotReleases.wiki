@@ -2,7 +2,7 @@
 
 A desktop app for Twitch streamers. It runs alert overlays, a full chat client, moderation tools, channel point and poll management, OBS control, and a clip and video manager, all from one window. It runs on your machine with a local server and an embedded database.
 
-LuckyBot works with just a Twitch login. Streamer.bot and LuckyBot Cloud are optional event sources you can add for more coverage. See [[Event-Sources|Event Sources]].
+LuckyBot works with just a Twitch login. Every Twitch feature works without Streamer.bot. Streamer.bot and LuckyBot Cloud are optional event sources you can add. See [[Event-Sources|Event Sources]].
 
 ## Getting started
 
@@ -15,6 +15,9 @@ LuckyBot works with just a Twitch login. Streamer.bot and LuckyBot Cloud are opt
 - [[Alerts-and-Variants|Alerts and Variants]]
 - [[Visual-Editor|Visual Editor]]
 - [[Advanced-Editor|Advanced Editor]]
+- [[Widgets]]
+- [[Goals-and-Charity|Goals and Charity]]
+- [[Spotify]]
 - [[Queues]]
 - [[Media-Library|Media Library]]
 
@@ -22,9 +25,13 @@ LuckyBot works with just a Twitch login. Streamer.bot and LuckyBot Cloud are opt
 
 - [[Chat]]
 - [[Activity-Feed|Activity Feed]]
+- [[Moderation]]
+- [[Channel-Points|Channel Points]]
+- [[Polls-and-Predictions|Polls and Predictions]]
+- [[OBS-Control|OBS Control]]
+- [[Video-Manager|Video Manager]]
 
-## Settings
+## Platform
 
+- [[LuckyBot-Cloud|LuckyBot Cloud]]
 - [[Settings]]
-
-More pages covering Moderation, Channel Points, Polls and Predictions, the Video Manager, OBS control, and LuckyBot Cloud are being added.
