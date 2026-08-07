@@ -13,11 +13,11 @@ Rewards are split into two tabs.
 
 ### Creating a reward
 
-On the Editable tab, create a reward and set its title, cost, and the other options Twitch supports.
+On the Editable tab, create a reward and set its title, cost, and the other options Twitch supports. Each reward row shows status tags for anything relevant: Disabled, Paused, Text input, Auto-fulfill, Queued, and its cooldown (for example `30s CD`). Use the row's buttons to pause or resume it, enable or disable it, edit it, or delete it.
 
 ### Copying a read-only reward
 
-To manage an existing reward in LuckyBot, copy it from the Read-Only tab. LuckyBot recreates it as its own reward so it becomes editable. Remove or disable the original on Twitch so viewers do not see two.
+To manage an existing reward in LuckyBot, use the ⋮ menu on a Read-Only reward to copy it. LuckyBot recreates it as its own reward so it becomes editable. Remove or disable the original on Twitch so viewers do not see two.
 
 ---
 

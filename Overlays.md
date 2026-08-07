@@ -12,6 +12,8 @@ Pick a type:
 
 - **Basic** - the drag-and-drop visual editor. Good for alert animations with images, text, video, and audio.
 - **Advanced** - the HTML, CSS, and JavaScript code sandbox. Use this for anything that needs custom code, such as a Spotify widget or a chat overlay.
+- **Widget** - an always-on overlay that stays on screen and updates live, rather than playing one-off alerts. See [[Widgets]].
+- **Static** - an always-on overlay similar to a widget, for content that does not need alert playback logic.
 
 After picking a type, give the overlay a name and click **Create**.
 
@@ -32,12 +34,12 @@ Advanced overlays give you a full code editor with HTML, CSS, and JavaScript tab
 A JavaScript API is injected automatically so the overlay can listen for events:
 
 ```js
-BEACON.on('Twitch.Follow', (data) => {
+LUCKYBOT.on('Twitch.Follow', (data) => {
   // data is the event payload
 });
 
 // listen for all events
-BEACON.on('*', (type, data) => {});
+LUCKYBOT.on('*', (type, data) => {});
 ```
 
 See the [[Advanced-Editor|Advanced Editor]].

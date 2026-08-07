@@ -21,13 +21,13 @@ You can also make a quick clip of the last several seconds from the [[Chat]] too
 The Clips tab browses your clips.
 
 - **Filter** by time range, such as the last stream, the last 24 hours, 7 days, 30 days, all time, or a custom range.
-- **Sort** by date or views.
-- **Filter by creator** to show clips made by a specific person, or just your own.
+- **Sort** by Newest first, Oldest first, Most viewed, or Least viewed.
+- **Filter by creator** - a dropdown of Anyone, Me, or an individual creator's name with their clip count, for example `Creator Name (5)`.
 
 ### Playing a clip
 
-Click a clip to play the real video in an in-app player, with the chat replay synced alongside it.
+Click a clip to play the real video in an in-app player, with the chat replay synced alongside it. The player shows who clipped it (**Clipped by ...**); click that name to filter the list to their clips.
 
 ### Downloading clips
 
-Download a single clip, or select several and download them in one batch to a folder you choose. There is no Twitch API to delete clips, so removing a clip is done on Twitch.
+Download a single clip, or click **Select** to enter multi-select mode with **Select all** / **Clear** and a **Download (N)** button for a batch. There is no Twitch API to delete clips; a **Manage / delete on Twitch** link opens Twitch's own clip manager for that.

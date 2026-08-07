@@ -27,11 +27,13 @@ LuckyBot works with just a Twitch login. Every Twitch feature works without Stre
 - [[Chat-Bot|Chat Bot]]
 - [[Commands]]
 - [[Activity-Feed|Activity Feed]]
+- [[Stats]]
 - [[Moderation]]
 - [[Channel-Points|Channel Points]]
 - [[Polls-and-Predictions|Polls and Predictions]]
 - [[OBS-Control|OBS Control]]
 - [[Video-Manager|Video Manager]]
+- [[Captions]]
 
 ## Platform
 

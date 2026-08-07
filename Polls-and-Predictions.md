@@ -20,7 +20,7 @@ While a poll is running, its live card shows the vote bars. Only one poll can ru
 
 ### Poll history
 
-The Polls tab lists past polls with their question, choices, outcome, and date. The winning choice is marked. You can sort the history by number, outcome, or date.
+The Polls tab lists past polls with their question, choices, outcome, and date, paged through with **‹ Prev** / **Next ›**. The winning choice is marked. Click **↻ Re-Run** on a past poll to start a new one with the same question and choices.
 
 ---
 
@@ -31,17 +31,17 @@ The Polls tab lists past polls with their question, choices, outcome, and date. 
 Click **New Prediction** and set:
 
 - The title
-- Two or more outcomes
+- Two or more outcomes (up to 10)
 - The prediction window (how long viewers can spend points)
 
 ### Managing a running prediction
 
 While a prediction is live you can:
 
-- **Lock** it, so no more points are spent
-- **Resolve** it by choosing the winning outcome, which pays out
+- **Lock** it (shown as `🔒 LOCKED - pick a winner`), so no more points are spent
+- Resolve it by choosing the winning outcome, which pays out
 - **Cancel and refund**, which returns everyone's points
 
 ### Prediction history
 
-The Predictions tab lists past predictions with their outcomes and result, including locked, resolved, and canceled (refunded) states.
+The Predictions tab lists past predictions with their outcomes and result, including locked, resolved, and canceled (refunded) states. Click a past prediction to open a details view with the full outcome breakdown and payouts, or click **↻ Re-Run** to start a new prediction with the same title and outcomes.

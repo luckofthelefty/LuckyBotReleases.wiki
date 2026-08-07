@@ -10,12 +10,19 @@ Go to **Overlays**, click **New Overlay**, and choose the **Widget** type. Then 
 
 Built-in templates include:
 
+- **Blank** - an empty widget to build your own from scratch.
 - **Spotify Now Playing** - album art, track, and progress bar. See [[Spotify]].
 - **Twitch Predictions** - a live prediction card with vote bars, timer, lock, and winner reveal.
+- **Twitch Polls** - a live poll card with real-time vote bars, a countdown timer, and a winner reveal.
+- **Weather** - current temperature and condition with an animated backdrop, with an option for US severe-weather alerts.
+- **Closed Captions** (experimental) - live on-screen captions of your speech. See [[Captions]].
+- **Sound Alerts** - an invisible overlay that plays sounds triggered by chat bot Play sound steps. See [[Commands]].
+- **Up Next (Queue)** - an on-stream list for a chat bot viewer queue, showing who is up now, next in line, and who else is waiting. See [[Chat-Bot|Chat Bot]].
+- **Custom WebSocket Feed** - shows `Custom.Event` payloads from LuckyBot Cloud as live key/value rows, useful for testing a raw socket feed.
 - **Pipes** - the classic pipes screensaver as a transparent overlay.
 - **Maze** - a first-person 3D scene for BRB or intermission that plays your Twitch clips on the walls.
 
-The follower, sub, bits, and charity goal bars are also always-on overlays. They live under the advanced templates. See [[Goals-and-Charity|Goals and Charity]].
+Goal bars are also always-on widgets: Follower Goal, Sub Tracker (current total), Daily Sub Goal, Bits Tracker (monthly total), Daily Bits Goal, a combined Goal Stack (daily subs, daily bits, and monthly subs as three stacked lines), and the Charity Goal. See [[Goals-and-Charity|Goals and Charity]].
 
 ---
 

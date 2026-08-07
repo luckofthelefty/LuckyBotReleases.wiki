@@ -16,8 +16,9 @@ The OBS page shows whether it is connected. If it cannot reach OBS, check that O
 
 - **Scenes** - switch the active scene.
 - **Sources** - toggle source visibility in the current scene.
-- **Audio Mixer** - mute or unmute inputs and adjust their volume.
-- **Go Live and Record** - start or stop streaming and recording. Both ask for confirmation first.
+- **Audio Mixer** - separate **Visible** and **Hidden** tabs (sources toggled off in the current scene still appear under Hidden); mute or unmute inputs and adjust their volume.
+- **Go Live / Stop Stream** and **Record / Stop Rec** - separate button pairs to start or stop streaming and recording. Both ask for confirmation first.
+- **↻ Refresh** - reloads scenes, sources, and audio inputs from OBS.
 
 ---
 

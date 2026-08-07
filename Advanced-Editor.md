@@ -97,10 +97,12 @@ Supported field types:
 | `image-input` | Text field for an image path |
 | `video-input` | Text field for a video path |
 | `sound-input` | Text field for an audio path |
+| `password` | Masked text input, for API keys and secrets |
+| `hidden` | Stored but never shown in the settings panel |
 | `hidden-info` | Read-only display with a copy button |
 | `button` | Opens a URL |
 
-Fields can be grouped into collapsible sections using the `group` property.
+Fields can be grouped into collapsible sections using the `group` property (and `groupCollapsed` to start a group collapsed), and shown only when another field has a particular value using `showIf`.
 
 In your HTML and CSS, use `{{fieldKey}}` to reference field values. These are replaced automatically when the preview renders.
 
