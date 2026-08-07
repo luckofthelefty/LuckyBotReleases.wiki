@@ -22,6 +22,12 @@ Connect to OBS over its WebSocket so LuckyBot can switch scenes, toggle sources,
 
 Connect with a token to receive events through the cloud and to use the mobile deck. This is optional.
 
+### Spotify
+
+Lets chat bot commands control Spotify (play, pause, skip) and lets viewers queue song requests. Playback control needs Spotify Premium, and Spotify must be playing on a device.
+
+Uses your own free Spotify app: create one at developer.spotify.com/dashboard, add `beacon://spotify-callback` as a Redirect URI, and paste its Client ID and Secret here, then click **Connect Spotify**. If the [[Spotify]] overlay widget already has credentials saved, **Copy from my music overlay** reuses them, and you still authorize once for playback control. This connection is separate from the widget's own Spotify connection (different permissions), though the same Spotify app works for both.
+
 ---
 
 ## Audio
