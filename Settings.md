@@ -1,117 +1,179 @@
 # Settings
 
-The Settings page is organized into tabs: Connections, Audio, Appearance, and System. The System tab is only shown in the desktop app.
+The Settings page has four tabs: **Connections**, **Audio**, **Appearance**, and **System**. System only appears in the desktop app. LuckyBot remembers the tab you were on.
+
+![Settings, Connections tab](images/settings.png)
 
 ---
 
 ## Connections
 
-### Twitch
-
-Log in with your Twitch account, or log out. Your login is what lets LuckyBot read your events and chat and act on your behalf.
-
-A **Twitch Auth** section shows your token status and expiry, with a manual **Refresh Auth Token** button (tokens also refresh automatically every 15 minutes) and a log for troubleshooting. If the token has expired or no refresh token is stored, log out and back in to re-authenticate.
+Connections is a row of sub-tabs, one per service: Streamer.bot, OBS Studio, Lumia Stream, Spotify, LuckyBot Cloud, StreamElements, TikTok LIVE, TreatStream, and Twitch auth. None of them is required. LuckyBot talks to Twitch on its own with your login.
 
 ### Streamer.bot
 
-Set the WebSocket address LuckyBot uses to reach Streamer.bot (default `ws://127.0.0.1:8080`), and a password only if your Streamer.bot server has authentication enabled. **Enable debug events** shows Streamer.bot's own debug events in the Activity feed; off by default since they are noisy. Click **Save & Reconnect**. This is optional. See [[Event-Sources|Event Sources]].
+Optional. Connecting a local Streamer.bot instance adds YouTube events and anything else your Streamer.bot connects to.
+
+- **WebSocket URL**: the address LuckyBot connects to. The default is `ws://127.0.0.1:8080`. In Streamer.bot, enable the server under Servers/Clients > WebSocket Server.
+- **Password**: only needed to send chat messages when Streamer.bot's WebSocket authentication is enabled.
+- **Enable debug events**: shows Streamer.bot debug events in the activity feed. Off by default because they are noisy.
+
+Click **Save & Reconnect** after making changes. The sidebar's Streamer.bot pill turns green when the connection is live.
 
 ### OBS Studio
 
-Connect to OBS over its WebSocket so LuckyBot can switch scenes, toggle sources, control audio, and start or stop the stream and recording. Enter the OBS WebSocket address (default `localhost:4455`) and password from OBS under **Tools › WebSocket Server Settings**, then click **Connect**.
+Connect to OBS WebSocket (v5) for the OBS page (scenes, sources, audio mixer, stream and record controls) and for automatic recovery of LuckyBot browser sources.
 
-A status dot shows Disconnected, Connecting, or Connected, with specific error messages ("Authentication failed. Check password." or "Could not connect. Is OBS running with WebSocket enabled?"). A **Disconnect** button appears once connected.
+1. In OBS, open **Tools > WebSocket Server Settings** and enable the server.
+2. Enter the **Address** (default `localhost:4455`) and the server **Password**.
+3. Click **Connect**.
 
-### LuckyBot Cloud
+![OBS Studio connection](images/settings-obs.png)
 
-Receive Twitch, Ko-fi, Streamlabs, and StreamElements events through the cloud, no local Streamer.bot required. Get a connection token at [cloud.luckybot.app](https://cloud.luckybot.app).
-
-Click **Validate** first to confirm the token and see which account it belongs to, then **Save & Connect**. The status indicator shows Connected (with your account name), Connecting/Reconnecting, Disconnected and retrying, or an error such as a rejected token or an expired subscription (with a renewal link). Click **Disconnect** to remove the saved token.
-
-### StreamElements
-
-Connects to a StreamElements account to import its overlays and AlertBox. Get your JWT token at streamelements.com/dashboard/account/channels (click **Show secrets**, then copy the JWT Token). The token is stored encrypted and only ever sent to StreamElements.
-
-Once connected, this section shows your StreamElements channel name and ID, with a **Disconnect** button.
+The status line shows Disconnected, Connecting, or Connected. A wrong password reads "Authentication failed. Check password." Once connected, LuckyBot also watches its own browser sources in OBS: if one stops talking to the app for 30 seconds, LuckyBot asks OBS to refresh it, which recovers a crashed overlay page without you touching OBS.
 
 ### Lumia Stream
 
-Lets chat bot commands, timers, and walk ons control Lumia Stream lights (trigger a Lumia command, set a light color, fire a Lumia alert). Enter your API token from Lumia's settings and the port (default `39231`), set a min and max brightness (1-100), and click **Test connection** to confirm it and see the Lumia version.
+Control your Lumia Stream lights from command, timer, and walk on steps: trigger Lumia commands, set colors, hold a state for minutes, and queue temporary alert cycles.
 
-Color commands never leave the brightness bounds you set: a viewer's "red 100" is capped at your max, "red 0" is raised to your min, and a color with no brightness given uses your max.
+In Lumia, open Settings, scroll to the API section, turn the API on, and copy the token.
 
-### TikTok LIVE
+- **API token**: paste the token from Lumia Settings.
+- **Port**: default 39231.
+- **Min brightness** and **Max brightness**: 1 to 100. Color commands never leave these bounds: a viewer's "red 100" is capped at the max, "red 0" is raised to the min, and a color with no brightness uses the max.
 
-See TikTok LIVE chat alongside your Twitch chat (tagged TT in the combined view) and fire alerts and command triggers on TikTok gifts, follows, subscribes, likes, and shares. Watch-only: LuckyBot cannot send TikTok chat or moderate, and events only arrive while the TikTok account is live.
+Click **Save**, then **Test connection**. A working setup reports the Lumia version it reached.
 
-Two connection modes:
-
-- **Through TikFinity (free)** - install TikFinity Desktop, connect your TikTok account there, and LuckyBot reads its local Events API.
-- **Direct connection** - connect straight to TikTok with just your username; a paid Euler Stream API key is optional and improves reliability.
-
-A status indicator shows Connected, Connecting/Waiting, or a connection error, with **Reconnect** and turn-off buttons.
+![Lumia Stream connection](images/settings-lumia.png)
 
 ### Spotify
 
-Lets chat bot commands control Spotify (play, pause, skip) and lets viewers queue song requests. Playback control needs Spotify Premium, and Spotify must be playing on a device.
+Lets chatbot commands control Spotify (play, pause, skip) and queue song requests with the Spotify step. Playback control needs Spotify Premium, and Spotify must be playing on a device.
 
-Uses your own free Spotify app: create one at developer.spotify.com/dashboard, add `beacon://spotify-callback` as a Redirect URI, and paste its Client ID and Secret here, then click **Connect Spotify** (or **Reconnect** once already connected). If the [[Spotify]] overlay widget already has credentials saved, **Copy from my music overlay** reuses them, and you still authorize once for playback control. Use **Test** to confirm the connection, and **Disconnect** to remove it. This connection is separate from the widget's own Spotify connection (different permissions), though the same Spotify app works for both.
+Uses your own free Spotify app: create one at developer.spotify.com/dashboard, add `beacon://spotify-callback` as a Redirect URI, and paste its **Client ID** and **Client Secret** here, then click **Connect Spotify**. Your browser opens the Spotify authorization page; approve it and come back.
+
+If a music overlay already has Spotify credentials saved, **Copy from my music overlay** reuses them. You still authorize once for playback control. This connection is separate from a music overlay's own Spotify connection (different permissions), though the same Spotify app works for both.
+
+Once connected, **Test** reports what is playing, and **Disconnect** removes the connection.
+
+### LuckyBot Cloud
+
+Optional. [LuckyBot Cloud](https://cloud.luckybot.app) relays events from services that only speak webhooks or cloud sockets, such as Ko-fi, Streamlabs, StreamElements, Fourthwall, and custom WebSocket feeds, and includes a mobile companion for watching chat and events from your phone. It needs a subscription.
+
+Paste your **Connection token** from cloud.luckybot.app, click **Validate** to confirm it and see which account it belongs to, then **Save & Connect**. Use the same Twitch account in LuckyBot and at cloud.luckybot.app, or the token is rejected.
+
+![LuckyBot Cloud connection](images/settings-cloud.png)
+
+When configured, the status line shows Connected, Connecting, Reconnecting, or an error such as "Subscription expired." **Disconnect** removes the saved token.
+
+### StreamElements
+
+Used by the StreamElements importer to read your StreamElements overlays and AlertBox so they can be brought into LuckyBot (see [Overlays](Overlays#importing-from-streamelements)).
+
+Get your JWT token at streamelements.com/dashboard/account/channels (click Show secrets, then copy the JWT Token), paste it into **JWT token**, and click **Connect**. The token is stored encrypted on this computer and only sent to StreamElements. The page then shows the channel it connected as.
+
+### TikTok LIVE
+
+See TikTok LIVE chat alongside your Twitch chat (tagged TT in the combined chat) and fire alerts and command triggers on TikTok gifts, follows, subscribes, likes, and shares. Watch only: LuckyBot cannot send TikTok chat or moderate. Events only arrive while the account is live.
+
+Two ways to connect:
+
+- **Through TikFinity (free)**, the default. Install and run TikFinity Desktop and connect it to the TikTok account. LuckyBot reads its local Events API automatically while it runs. No TikTok login is needed in LuckyBot. If you change the connected account in TikFinity, click **Reconnect**.
+- **Direct connection**. Connects straight to TikTok without TikFinity. Enter the **TikTok username**. TikTok requires signed connections and the signing service (Euler Stream) charges for webcast signing, so this mode usually needs a paid **Euler Stream API key**.
+
+Click **Turn on**. The status line shows Connected, Connecting, or Waiting, plus **Reconnect** and **Turn off** buttons.
+
+![TikTok LIVE connection](images/settings-tiktok.png)
+
+### TreatStream
+
+Connect TreatStream directly so treats arrive complete. Streamer.bot can relay them, but it forwards only part of each treat.
+
+TreatStream needs an app of your own, the same way Spotify does. Open your TreatStream API settings, create an app with the redirect URL `beacon://treatstream-callback`, paste its **Client ID** and **Client Secret**, and click **Save app**. Then click **Connect TreatStream**, approve LuckyBot in the browser, and come back.
+
+Once connected: **Send a test treat** fires a treat through the same path a real one takes (check the Activity feed), **Reconnect** re-opens the live socket, and **Disconnect** removes the connection.
+
+### Twitch auth
+
+LuckyBot uses your Twitch login for events, chat, and channel actions. Tokens refresh automatically every 15 minutes.
+
+This section shows the refresh token status and expiry. **Refresh Auth Token** forces a refresh and logs each step, which helps when diagnosing a login problem. If no refresh token is stored, sign out and back in.
 
 ---
 
 ## Audio
 
-### Text-to-speech
+Text-to-speech for alerts and the chatbot's Speak step. All keys are stored encrypted.
 
-Choose a provider from the dropdown, then fill in its fields. All keys are stored encrypted.
+![Audio settings](images/settings-audio.png)
 
-- **ElevenLabs** - API key and Voice ID. A link opens the ElevenLabs voice library to pick one.
-- **Amazon Polly (AWS)** - AWS Access Key ID, Secret Access Key, a region (US East, US West, EU West, EU Central, AP Southeast, AP Northeast), and a voice picker (Brian, Amy, Emma, Matthew, Joanna, Salli, Joey, Ruth, Stephen). A link opens AWS's full voice list.
-- **TTS.Monster** - API key and Voice ID, with links to get a key and browse voices.
+### Provider
 
-If more than one audio output device is available, an **Output Device** dropdown appears (this only affects playback in the editor; OBS browser sources route audio through the OBS mixer regardless). Click **Save**, or **Test** to play a short sample through the current settings. TTS can then be enabled per alert in the alert editor. See [[Alerts-and-Variants|Alerts and Variants]].
+Choose **ElevenLabs**, **Amazon Polly (AWS)**, or **TTS.Monster**.
+
+- **ElevenLabs**: API Key and Voice ID. **Browse voices** opens the ElevenLabs voice library.
+- **Amazon Polly**: AWS Access Key ID, Secret Access Key, Region, and a Voice picker grouped by language (the full Polly catalog; neural voices fall back to standard automatically where a region lacks them). **Full voice list** opens the AWS voice list.
+- **TTS.Monster**: API Key and Voice ID. **Get an API key** and **Browse voices** open the TTS.Monster console.
+
+### Output Device
+
+If you have more than one audio output, a dropdown lets you choose which device TTS plays through. This only affects playback inside the app. OBS browser sources route audio through the OBS mixer regardless of this setting.
+
+Click **Save** to apply changes, or **Test** to hear a short sample with the current settings.
 
 ---
 
 ## Appearance
 
-Choose a color theme for the dashboard. Click any theme card to apply it. The change takes effect immediately.
+Click a theme card to change the dashboard color theme: Ember (default), Violet, Ocean, Forest, Rose, or Slate. The change applies immediately.
+
+![Appearance themes](images/settings-appearance.png)
 
 ---
 
 ## System
 
-These options are only in the desktop app.
+Desktop app only.
 
 ### Startup
 
 - **Run LuckyBot at Windows startup**
 - **Open Activity Feed window at startup**
-- **Keep running in the background when the window closes** - closing the window hides LuckyBot to the tray and keeps counting subs, follows, and bits, and keeps the chat bot and overlays running. Quit fully from the tray icon. Pair this with running at startup so nothing is missed while your PC is on.
-- **Ask for confirmation before closing LuckyBot**
+- **Keep running in the background when the window closes**: closing the window hides LuckyBot to the tray and keeps counting subs, follows, and bits, and keeps the chatbot and overlays running. Quit fully from the tray icon. Pair it with "Run at Windows startup" so nothing is missed while your PC is on.
+- **Ask for confirmation before closing LuckyBot**: on by default.
 
-Chat windows that should reopen automatically are configured per channel under **Chat > ⚙ > Popouts & Overlays**, not here.
+Chat windows can also open at startup per channel, under Chat > settings > Popouts & Overlays.
 
 ### App
 
-- **Open data folder** - opens the folder where LuckyBot stores its database and app files.
-- **Check for updates** - manually checks for a new version, showing the result (up to date, an update available, ready to install, or an error) and download progress.
-- **Export all overlays** - saves every overlay as a separate `.beacon` file, with a confirmation of how many were exported.
+- **Open data folder**: opens the folder that holds the database, logs, and backups.
+- **Check for updates**: checks now. The app also checks on startup.
+- **Download updates automatically**: new versions download in the background and install the next time you close LuckyBot. A banner still offers to restart sooner.
+- **Export all overlays**: saves every overlay as a separate `.beacon` file.
 
-LuckyBot also checks for updates automatically and installs them in the background, prompting you to restart when an update is ready.
+### Privacy
 
-### Diagnostics logs
+Once a day LuckyBot sends your Twitch name, the app version, and how many overlays, commands, and timers you have. It never sends anything off your PC (real name, location, IP, email, files), your chat, your viewers, your keys, or what your commands and overlays say. **Let the developer know I use LuckyBot** turns this off.
 
-Export websocket and server logs into a single ZIP file to share for troubleshooting. Choose a time range (last 24 hours, 3 days, 7 days, or all available) and click **Export Logs ZIP**; the resulting file path is shown on success.
+### Diagnostics Logs
+
+Export a ZIP of WebSocket and server logs for troubleshooting. Choose **Include logs from** (last 24 hours, 3 days, 7 days, or all available) and click **Export Logs ZIP**. The same bundle is attached automatically when you send a bug report from the sidebar.
 
 ### Backups
 
-LuckyBot takes a database snapshot automatically before each update, and can take them on a schedule.
+LuckyBot takes a database snapshot before each update and can take them on a schedule.
 
-- **Automatic scheduled backups** - toggle on and pick a frequency (Daily, Weekly with a weekday picker, Monthly with a day of month, or Custom with individual weekday checkboxes) and a time of day.
-- **Skip while I'm live** - postpones a scheduled backup until after the stream.
-- **Keep the last N backups** - how many snapshots to retain (2 to 50).
-- **Back up now** - takes a manual snapshot at any time; the local server briefly restarts to take it.
+- **Automatic scheduled backups**: on by default. Pick **How often** (Daily, Weekly, Monthly, or Custom weekdays) and the time of day.
+- **Skip while I'm live (back up after the stream)**: on by default.
+- **Keep the last N backups**: 2 to 50, default 10.
+- **Back up now**: takes a snapshot immediately. The local server restarts briefly to do it.
 
-Each backup shows the app version it was taken on and the timestamp. Click **Restore** to roll back to that snapshot; the app restarts to apply it. If the installer for that version is not in the backup folder, you are offered **Restore database only** instead, or you can drop the matching `LuckyBot-Setup-x.y.z.exe` into the shown backup folder and try again.
+Each backup lists the app version and time it was taken. **Restore** rolls back to that snapshot and restarts the app. If that version's installer is not in the backup folder, you can still choose **Restore database only**.
 
+---
+
+## Sidebar extras
+
+- **Workspace switcher**: appears under the logo when more than one workspace is available to you, for example one shared by another streamer. Switching reloads the dashboard for that workspace.
+- **Streamer.bot pill**: green when connected, red "Streamer.bot off" otherwise. Click it to open this page.
+- **Report a bug or request a feature**: opens a short form. Bug reports can include your recent logs (no passwords or tokens) and a screenshot, and go straight to the developer.

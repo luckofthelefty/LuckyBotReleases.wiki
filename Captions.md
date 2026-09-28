@@ -1,25 +1,11 @@
-# Captions
+# Closed Captions
 
-Experimental. Live, on-screen closed captions of your speech, generated on your machine with no cloud service involved.
+Live on-screen captions from a fully offline speech-to-text engine. No cloud service, nothing leaves your machine. This feature is marked experimental.
 
----
+![Captions page](images/captions.png)
 
-## Setting it up
+1. Add the **Closed Captions** overlay (Advanced tab of the New Overlay browser) to OBS and style it: font, colors, outline, position, line count, hold time, and a profanity filter.
+2. On the Captions page, pick your microphone and click **Start captions**. The first start downloads the speech model (about 40 MB). Captions keep running if you switch pages or minimize the app.
+3. A live preview shows what viewers see. An option starts captions automatically when LuckyBot opens.
 
-1. Pick your audio input from the dropdown (your microphone, or a virtual audio cable if you want to caption game or desktop audio). Click **Refresh inputs** if a device you plugged in does not show up.
-2. Click **Start**. The first run downloads a small speech model (about 40 MB), then begins listening.
-3. Optionally check **Auto-start** so captions begin listening as soon as the app opens.
-
-The status line shows Idle, Downloading model, Listening, or an error. Live partial and final transcriptions appear on the page as you speak.
-
----
-
-## Showing captions on stream
-
-Add the Closed Captions overlay template from **Overlays > New Overlay**, then copy its URL into an OBS Browser Source, the same as any other overlay. See [[Overlays]].
-
----
-
-## Getting good accuracy
-
-Speech recognition works best on a clean voice-only input. If you want to caption over game audio, route your mic through a virtual audio device (such as VB-Cable or VoiceMeeter) so the captured input is voice only, not a mix with game sound.
+Feed it just your voice, not a mix with game audio, for the cleanest results. To caption a guest or a game, pick a virtual audio cable as the input.

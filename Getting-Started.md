@@ -3,87 +3,118 @@
 ## What you need
 
 - Windows 10 or later (64-bit)
-- A Twitch account
 - OBS Studio or any software that supports browser sources
+- A Twitch account
 
-Streamer.bot is not required. You can add it later as an event source if you want bot-account sending, YouTube events, or a few Streamer.bot only events. See [[Event-Sources|Event Sources]].
+That is everything. LuckyBot connects to Twitch directly with your login, so events, chat, and channel actions work with no other software. Streamer.bot and LuckyBot Cloud are optional add-ons covered in Step 5.
 
 ---
 
 ## Install
 
-Download the latest installer from the [Releases](https://github.com/luckofthelefty/LuckyBotReleases/releases/latest) page and run it. LuckyBot is added to your Start menu and desktop. After the first install, LuckyBot updates itself, so new versions download and install on their own.
+Download the latest installer from the [Releases](https://github.com/luckofthelefty/LuckyBotReleases/releases) page and run it. LuckyBot is added to your Start menu and desktop, and updates itself when new versions come out, taking a database backup first.
 
 ---
 
 ## First launch
 
-Open LuckyBot. The dashboard opens in an app window. A local server and an embedded database start automatically in the background. There is nothing else to install.
+Open LuckyBot. A local server starts on port 58315 and an embedded database initializes automatically. There is nothing else to install or configure.
+
+Click **Sign in with Twitch**. The app shows a code and a link. Open the link in your browser, enter the code, and approve the login. The dashboard opens on the Home page.
+
+![Home page](images/home.png)
+
+Home has a **Getting started** card with the four steps below, a **Stream info** editor for your title, category, and tags, quick actions, and your recent events and overlays.
 
 ---
 
-## Step 1 - Log in with Twitch
+## Step 1: Create an overlay
 
-Click **Log in with Twitch** and authorize the app. This lets LuckyBot read your chat and events, show alerts, and act on your behalf for things like sending messages, moderation, polls, and channel points.
+Click **Overlays** in the sidebar, then **+ New Overlay**.
 
-Once you are logged in, events from your channel start flowing in with no extra setup. Open the [[Activity-Feed|Activity Feed]] to confirm events are arriving.
+![Template browser](images/overlays-template-browser.png)
 
----
+The template browser has six tabs:
 
-## Step 2 - Create an overlay
+- **Starter**: ready-made drop-ins. Stream Alerts gives you a full alert set (follow, sub, resub, gift sub, gift bomb, bits, raid) in one click. Charity Goal shows a live progress bar for an active Twitch charity campaign.
+- **Basic**: event-driven alerts built in the drag-and-drop visual editor.
+- **Static**: always-on graphics.
+- **Widget**: goals and live counters, including ready-made follower, sub, and bits goals that need no setup.
+- **Reactive**: a character that reacts to events, moving along paths you draw and returning to an idle loop.
+- **Advanced**: an HTML/CSS/JS code sandbox, with templates like Spotify Now Playing, Twitch Polls, a subathon timer, and Closed Captions.
 
-Click **Overlays** in the sidebar, then **New Overlay**.
-
-Pick a type:
-
-- **Basic** - the drag-and-drop visual editor, good for most alert setups
-- **Advanced** - an HTML, CSS, and JavaScript code sandbox for custom overlays
-
-Give it a name and click **Create**. See [[Overlays]] for more.
+Each tab also lists community templates from the Shared Library. Pick a template, give it a name, and click **Create**. The fastest path for a new setup is the Starter tab's Stream Alerts.
 
 ---
 
-## Step 3 - Add an alert
+## Step 2: Add the overlay to OBS
 
-Inside the overlay, click **New** in the alerts panel. Type a name like "Follower Alert" and press Enter. The alert editor opens.
-
-1. Set the **event type** in the top bar. Pick the event that triggers the alert from the **Twitch** tab, for example a follow or a sub. No Streamer.bot needed.
-2. Add layers to the canvas (text, image, video, audio) from the layers panel.
-3. Position and style each layer in the properties panel.
-4. Set animations on each layer.
-5. Set the **Duration** in the top bar.
-6. Click **Save** or press Ctrl+S.
-
-See [[Alerts-and-Variants|Alerts and Variants]] and the [[Visual-Editor|Visual Editor]].
-
----
-
-## Step 4 - Add the overlay to OBS
-
-Go back to the overlay page and click **Copy URL**. In OBS:
+On the overlay card, click **Copy URL**. In OBS:
 
 1. Add a new **Browser Source**.
-2. Paste the URL.
-3. Set the width and height to match your canvas size, usually 1920 x 1080.
+2. Paste the copied URL into the URL field.
+3. Set the width and height to match the canvas size shown on the overlay card (usually 1920 x 1080).
+
+Leave "Shutdown source when not visible" off for alert overlays, so the page keeps its connection to LuckyBot between scenes.
 
 ---
 
-## Step 5 - Test an alert
+## Step 3: Customize an alert
 
-In the alert editor, click **Test** in the top bar. This plays the alert immediately using sample data so you can preview it in OBS before going live.
+Open the overlay and click any alert to open the editor.
+
+![Visual editor](images/visual-editor-text-selected.png)
+
+1. Pick which events trigger it in the **Event** tab of the Alert Settings panel.
+2. Add and style layers (text, image, video, GIF, audio, shapes) on the canvas.
+3. Set show and hide animations, or use the keyframe animator for full timelines.
+4. Set the hold duration in the **Duration** tab.
+5. Click **Save** or press Ctrl+S.
+
+See [Alerts and Variants](Alerts-and-Variants) and the [Visual Editor](Visual-Editor) for details.
 
 ---
 
-## Optional - Add another event source
+## Step 4: Test an alert
 
-LuckyBot already covers Twitch events through your login. If you use Streamer.bot, or want to receive events through the cloud for a mobile setup, see [[Event-Sources|Event Sources]].
+Click **Test** in the editor's top bar to play the alert with sample data. Use the arrow next to it and check **Live** if you also want the test to fire in OBS, not just the preview.
+
+You can also fire test events for any source from the [Activity Feed](Activity-Feed), or replay any real past event from there.
+
+---
+
+## Step 5: Optional connections
+
+LuckyBot works fully on its own. Two optional connections add more sources:
+
+### Streamer.bot
+
+Connecting a local [Streamer.bot](https://streamer.bot) instance adds YouTube events and anything else your Streamer.bot connects to. In Streamer.bot, enable the WebSocket server (Servers/Clients > WebSocket Server, default `127.0.0.1:8080`), then set the URL in **Settings > Connections > Streamer.bot** and click **Save & Reconnect**.
+
+### LuckyBot Cloud
+
+[LuckyBot Cloud](https://cloud.luckybot.app) relays events from services such as Ko-fi, Streamlabs, StreamElements, Fourthwall, and custom WebSocket feeds, and includes a mobile companion. Get a token at cloud.luckybot.app, paste it in **Settings > Connections > LuckyBot Cloud**, and click **Save & Connect**.
+
+When more than one source delivers the same Twitch event, LuckyBot fires exactly one alert. Twitch's own feed wins, then Streamer.bot, then Cloud.
+
+Other connections (OBS Studio, Lumia Stream, Spotify, StreamElements, TikTok LIVE, TreatStream) are described in [Settings](Settings).
 
 ---
 
 ## Where to go from here
 
-- [[Overlays]] - manage overlays, export and import
-- [[Alerts-and-Variants|Alerts and Variants]] - conditions, variants, match modes
-- [[Chat]] - the built-in chat client and moderation
-- [[Activity-Feed|Activity Feed]] - view stream events
-- [[Settings]] - connections, themes, text-to-speech
+- [Overlays](Overlays): manage overlays, import from StreamElements, export and import
+- [Alerts and Variants](Alerts-and-Variants): conditions, variants, match modes, the Deck
+- [Visual Editor](Visual-Editor): layers, shapes, paths, animations, and the canvas
+- [Reactive Overlays](Reactive-Overlays): a character that reacts to events
+- [Advanced Editor](Advanced-Editor): the HTML/CSS/JS sandbox and its API
+- [Widgets](Widgets): goals, counters, and live stats on screen
+- [Chat](Chat): the built-in chat client, moderation tools, and the OBS chat overlay
+- [Chatbot](Chat-Bot): commands, timers, currency, watch time, games, song requests, and bot imports
+- [Commands](Commands): every response type, variable, and multi-action step, with examples
+- [Stream Tools](Stats): stats, polls, predictions, channel points, moderation, OBS control, captions
+- [Thons](Thons): subathons and point-a-thons with a live timer and goals
+- [Activity Feed](Activity-Feed): view, test, and replay stream events
+- [Alert Queues](Queues): control how alerts are ordered and timed
+- [Media Library](Media-Library): your images, video, and audio
+- [Settings](Settings): connections, audio, appearance, and system options

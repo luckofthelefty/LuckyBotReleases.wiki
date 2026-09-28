@@ -1,29 +1,27 @@
 # Goals and Charity
 
-LuckyBot includes progress bar overlays for follower, subscriber, and bits goals, plus a live Twitch charity campaign bar. They track natively from your Twitch login, with no Streamer.bot setup.
+LuckyBot includes live goal widgets for followers, subscribers, and bits, plus a live Twitch charity campaign bar. They track natively from your Twitch login, with no Streamer.bot setup.
 
 ---
 
-## Goal overlays
+## Goal widgets
 
-Three goal templates are available:
+The **Widget** tab of the New Overlay browser has ready-made, fully styled goals:
 
-- **Follower Goal** - progress toward a follower target
-- **Sub Goal** - progress toward a subscriber target
-- **Bits Goal** - progress toward a bits target
+- **Follower Goal**: total followers toward a target
+- **Sub Tracker (Current Total)**: active subscriber count toward a goal
+- **Daily Sub Goal**: subs this stream, resets when you go live
+- **Bits Tracker (Monthly Total)** and **Daily Bits Goal**
+- **Goal Stack (Subs + Bits)**: three stacked goal lines in one overlay
 
-Each can be set to track:
+Pick one, name it, copy the URL into OBS as a Browser Source, and it works. Open it in the editor to restyle anything, or build your own goal from any metric and period with **Advanced Widget Setup**. Targets and current counts can be edited on the [Stats](Stats) page. See [Widgets](Widgets) for the full picture.
 
-- **Persistent** - your real running total, and never resets
-- **Daily** - resets each time you go live
-- **Monthly** - resets at the start of each calendar month
-
-To add one, go to **Overlays**, click **New Overlay**, and pick the goal template. Set your target and styling in the overlay's fields, then add its URL to OBS as a Browser Source.
+For a goal that also adds time or points to a subathon, see [Thons](Thons).
 
 ---
 
 ## Charity goal
 
-The **Charity Goal** overlay shows a live progress bar for your active Twitch charity campaign, raised against the goal. It auto-hides when no campaign is running, so you can leave it in your scene year round.
+The **Charity Goal** overlay (Starter tab) shows a live progress bar for your active Twitch charity campaign, raised against the goal. It auto-hides when no campaign is running, so you can leave it in your scene year round.
 
-Add it the same way as a goal overlay. It reads your active campaign directly from Twitch, so there is nothing to configure beyond styling: a label override, an option to use the charity's own logo or a fallback emoji icon, whether to show the percent raised, whether to hide the widget when no campaign is active, and the usual appearance fields (colors, font, width, bar height, corner radius).
+It reads your active campaign directly from Twitch, so there is nothing to configure beyond styling: a label override, an option to use the charity's own logo or a fallback icon, whether to show the percent raised, whether to hide the widget when no campaign is active, and the usual appearance fields (colors, font, width, bar height, corner radius).

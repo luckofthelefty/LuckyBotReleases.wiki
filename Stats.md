@@ -1,41 +1,18 @@
 # Stats
 
-A session and lifetime statistics dashboard, tracked natively from your Twitch login. Six tabs: Session, Totals, Aggregates, Labels, Goals, and Settings.
+Live counts for followers, subscribers, gifted subs, bits, raids, raiders, and tips, across six tabs. Resubs are folded into subscribers.
 
----
+![Stats page](images/stats-session.png)
 
-## Session
+- **Session**: counts for the current stream. Resets automatically when you go live, or manually with Reset Session. Every value is editable.
+- **Totals**: all-time totals. Followers, subscribers, and bits come live from Twitch and are not editable; gifted subs, raids, raiders, and tips can be edited to seed a starting number.
+- **Aggregates**: this week and this month (or a rolling 30 days), plus top cheerer, tipper, and gifter leaderboards and an editable all-time gifter board. An **All subs** card adds subscribers and gifted subs together.
+- **Labels**: the latest and recent contributor per type (latest follower, latest sub, latest cheerer, tipper, raider). Edit to override what overlays show.
+- **Goals**: a target and progress bar for followers, subs, bits, and tips, with a Reset Goals action.
+- **Settings**: reset buttons; **Aggregation timing** (calendar week and month, or a rolling 30 days); **Hold weekly/monthly resets until the stream ends** for streams that cross a boundary; and **Sub counting**.
 
-Counts since your last reset: Followers, Subscribers, Gifted Subs, Bits, Raids, Raiders, and Tips. **Reset Session** in the header zeroes these out, typically at the start of a new stream.
+![Stats settings](images/stats-settings.png)
 
----
+**Count only subs announced in chat** changes what a "sub" is. Off (default): a renewal counts even when the viewer never shares it, such as a Prime re-sub, a lapsed sub returning, or an offline renewal, which matches how Twitch's own analytics count. On: new subs, shared resubs, and gifted subs count, silent renewals do not, so your counters match what your chat saw. It applies from the moment you turn it on.
 
-## Totals
-
-All-time cumulative counts. Twitch-sourced totals (like your all-time follower count) are read-only; others accumulate as events come in.
-
----
-
-## Aggregates
-
-Leaderboards: top followers, subscribers, cheerers, tippers, and raiders over different time periods.
-
----
-
-## Labels
-
-The latest actor for each event type: latest follower, latest subscriber, latest cheerer, latest tipper, latest raider. **Reset Labels** clears them.
-
----
-
-## Goals
-
-Set targets for Followers, Subscribers, Bits, and Tips, with a progress display against each. **Reset Goals** clears your targets and progress.
-
----
-
-## Settings
-
-Choose which metrics and labels are visible elsewhere (for example, on Stats widgets). See [[Widgets]].
-
-All fields on this page save back automatically, and the page refreshes every few seconds while open.
+Click any count to edit it, for example to match another tracker. Everything here is available to widgets as live variables. See [Widgets](Widgets).

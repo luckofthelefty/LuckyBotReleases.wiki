@@ -1,27 +1,12 @@
 # OBS Control
 
-The OBS page controls OBS Studio from inside LuckyBot. You can switch scenes, toggle sources, control audio, and start or stop your stream and recording.
+Connect OBS under **Settings > Connections > OBS Studio** (enable the WebSocket server in OBS first). The OBS page then gives you:
 
----
+![OBS page](images/obs.png)
 
-## Connecting
+- **Go Live / Stop Stream** and **Record / Stop Rec** buttons with a status pill, each with a confirmation.
+- A **scene switcher** with the live scene tagged.
+- A **Sources** panel to toggle source visibility in the current scene.
+- An **Audio Mixer** with per-input mute and volume, split into Visible and Hidden sources.
 
-LuckyBot talks to OBS over the OBS WebSocket. In OBS, open **Tools > WebSocket Server Settings** and enable the server, then enter the address and password in LuckyBot under [[Settings]] > Connections.
-
-The OBS page shows whether it is connected. If it cannot reach OBS, check that OBS is running with the WebSocket server enabled and that the address and password match.
-
----
-
-## What you can control
-
-- **Scenes** - switch the active scene.
-- **Sources** - toggle source visibility in the current scene.
-- **Audio Mixer** - separate **Visible** and **Hidden** tabs (sources toggled off in the current scene still appear under Hidden); mute or unmute inputs and adjust their volume.
-- **Go Live / Stop Stream** and **Record / Stop Rec** - separate button pairs to start or stop streaming and recording. Both ask for confirmation first.
-- **↻ Refresh** - reloads scenes, sources, and audio inputs from OBS.
-
----
-
-## Control from your phone
-
-With LuckyBot Cloud connected, the mobile deck can control OBS the same way from your phone, so you can switch scenes or mute a source without alt-tabbing. See [[LuckyBot-Cloud|LuckyBot Cloud]].
+The same connection lets chatbot steps switch scenes, toggle sources and filters, and mute inputs, and lets LuckyBot refresh one of its own browser sources automatically if the page stops responding.

@@ -1,103 +1,82 @@
 # Chat
 
-The Chat page is a full Twitch chat client built into LuckyBot. You can read and send chat, moderate, follow several channels at once, and pop chat out into its own window or an OBS dock. It works with just your Twitch login. Streamer.bot is only needed for a few extras noted below.
+The Chat page is a full Twitch chat client: read and send chat, run moderation, and manage other channels you moderate, all inside LuckyBot. It works natively from your Twitch login.
+
+![Chat page](images/chat.png)
 
 ---
 
-## Reading chat
+## The chat view
 
-Open **Chat** in the sidebar. Your own channel loads by default. Messages arrive directly from Twitch, so no other software is required.
+Messages show badges, emotes (including BetterTTV, FrankerFaceZ, and 7TV), animated cheermotes, replies, and pronouns. First-time chatters and first messages of the stream can be highlighted, @-mentions of you can be colored, and non-English messages can show an English translation underneath.
 
-Each message shows the chatter name in their color, their badges, and the message with emotes rendered. Cheers, subs, raids, follows, announcements, channel point redemptions, watch streaks, and Power-Ups appear inline as event cards.
+Power-Up message effects and gigantified emotes render like native Twitch. Deleted and banned messages are struck through or removed, based on your setting.
 
----
+Hover a message for quick actions: copy, reply, pin, shoutout, and moderation actions. Click a username for the viewer card, which shows their history in your chat and their watch time.
 
-## Sending chat
+During a shared chat session, a banner at the top shows the participating channels, and messages from other channels are tagged and shown with the source streamer's picture. With TikTok LIVE connected, TikTok chat appears in the same view tagged TT.
 
-Type in the box at the bottom and press Enter. Messages send as you, directly through Twitch.
-
-To send from a separate bot account instead, connect Streamer.bot and turn on the bot-account option in **Settings > Sending** inside the Chat page.
-
-You can reply to a specific message by hovering it and choosing reply.
+Event cards for subs, gifts, bits, raids, follows, channel points, watch streaks, and mod anniversaries appear inline. Repeated TikTok "shared the stream" cards collapse into one card with a count.
 
 ---
 
-## Multiple channels
+## Toolbar
 
-You can moderate other channels alongside your own.
+Above the chat: **Marker** (drop a stream marker), **Clip** (create a clip), **Raid** and **Cancel raid**, **Shoutout**, the next ad countdown with a **Snooze ad** button, **Clear chat**, and the chat settings menu.
 
-- Click **Add** and pick a channel you moderate to open it in a new tab.
-- Drag tabs to reorder them.
-- **Show my channel tab** in **Settings > Display** hides your own tab if you only want to watch other channels (also useful while moderating others).
-- Open any channel in its own window from **Settings > Popouts & Overlays**.
+A collapsible **Mod** strip toggles Slow, Followers-only, Subs-only, Emote-only, and Unique-chat modes, plus Shield mode.
 
-Your own channel reads and sends through Twitch directly. Moderated channels read over Twitch chat and support the same moderation actions. Messages from a shared chat session or a raid can be dimmed with **Dim shared chat and raid messages**, so your own channel's messages stand out.
+While a raid is outgoing, a bar shows the target, the live count of viewers ready, and a countdown, with a Cancel button. Live bars for hype trains, polls, predictions, and ads appear the same way.
 
 ---
 
-## Moderation
+## Sending
 
-Hover over a message for quick actions: reply, delete, time out, ban, shout out, and pin.
+Type in the compose bar and press Enter. An emote picker, @-mention autocomplete, and :emote: autocomplete are built in. **Announce** sends the message as a Twitch announcement.
 
-A moderation strip above the compose box controls the room: slow mode, followers-only, subscribers-only, emote-only, unique chat, and shield mode.
+Slash commands are supported: `/ban`, `/unban`, `/timeout`, `/untimeout`, `/purge`, `/shoutout` (`/so`), `/clear`, `/raid`, `/unraid`, `/marker`, `/announce` (with color variants), `/slow`, `/followers`, `/subscribers`, `/emoteonly`, `/uniquechat` (each with an off variant), `/me`, `/commercial`, and `/help`. If a slash command fails (for example an ad on cooldown), the reason shows to you in chat instead of being posted to Twitch.
 
-When a message is deleted or a user is banned or timed out, by you or anyone else, the chat reflects it. In **Settings > Moderation** you can choose whether removed messages are struck through and muted, or removed from the feed entirely.
-
----
-
-## Event cards, filters, and colors
-
-Stream events show inline as cards: subs, resubs, gift subs, gift bombs, raids, follows, cheers, announcements, channel point redemptions (including Highlight My Message), watch streaks, and Power-Ups.
-
-In **Settings > Events** you can show or hide each category and set its card color. **Expand each recipient** shows every "gifted a sub to..." line individually, like native Twitch chat, instead of collapsing a gift bomb into one "gifted N subs" line. These settings can be applied to all channels or to a specific channel using the channel selector at the top of that tab.
+Messages can be sent from your account, or from a bot account via the Sending tab in chat settings.
 
 ---
 
-## Highlights
+## Moderating other channels
 
-You can call out certain messages with a background color, each with its own color picker in **Settings > Display**:
+The tab bar holds your own channel plus any channels you moderate. Click **Add a channel to moderate** to pick from channels where you are a moderator.
 
-- First chat of the stream
-- First-time chatters
-- Messages directed at you (mentions)
+Each moderated tab is a full chat view with mod actions, pinned messages, channel point redemptions, polls, hype train and ad timers, and event cards (subs, gifts, raids) for that channel. Shared chat is attributed there too. Tabs drag to reorder, and each has a popout button and a remove button.
 
 ---
 
-## Display options
+## Popouts and OBS
 
-In **Settings > Display**:
-
-- **Show all badges** - off keeps Mod, VIP, and Sub badges and hides cosmetic ones (game badges, Prime, Turbo); on shows every badge
-- **Show pronouns**
-- **Show timestamps** - a clock (`hh:mm`) or relative (`1m ago`) format, and 12-hour or 24-hour for the clock format
-- **Show English translation** - pick a target language from a curated list of around 30 (French, German, Spanish, Portuguese, Italian, Japanese, Korean, Mandarin, and more)
-- **Extension messages** from chat extensions
-- **Emote extensions** - separate toggles for BetterTTV, FrankerFaceZ, and 7TV
-- **Trusted links** - domains you have chosen to trust open without a warning prompt next time; remove one to require the prompt again
-- **Chat text size** (dock and popout only) - Small, Default, Large, Extra large, or Huge
-- GIFs and direct image links unfurl inline in the dock and popout chat
+- Any chat tab can pop out to its own window, and popouts can be set to open at startup per channel.
+- **Chat settings > Popouts & Overlays** has an **OBS chat dock URL** you can add in OBS as a Custom Browser Dock, so chat lives inside OBS.
+- The same tab links to the **Chat Overlay** page for showing chat on stream. See below.
 
 ---
 
-## Clear chat on a new stream
+## Chat overlay for OBS
 
-By default the chat clears when a new stream starts, the same as Twitch. To keep the log between streams, turn off **Clear chat when a new stream starts** in **Settings > Display**.
+The Chat Overlay page (Chat settings > Popouts & Overlays > Chat overlay) styles the chat your viewers see on stream. The running OBS source restyles itself within a few seconds of any change, no refresh needed, and your own chat windows are unaffected.
+
+![Chat overlay setup](images/chat-overlay-setup.png)
+
+- **Text**: size, font (a list of Google Fonts or any custom Google Font name), bold, all caps, message on its own line, hide usernames.
+- **Look**: outline and shadow strength, emote size, line spacing, which badges show, profile pictures, shared chat avatars, chat GIFs, timestamps, and dimming of shared chat and raid messages.
+- **Motion**: the new-message animation (slide, fade, pop), hide after N seconds, newest at the top or bottom, and a transparent, dimmed, or dark background.
+- **Filters**: hide known chat bots, hide `!commands`, and hide specific users. Event cards follow the Events tab of your chat settings.
+
+The live preview is the real overlay running a demo chat. Click **Copy OBS browser source URL** and add it in OBS as a Browser Source; 480 x 800 is a good starting size.
 
 ---
 
-## Popouts and the OBS dock
+## Chat settings
 
-- **Popout window** - open chat, or a single channel, in its own window from **Settings > Popouts & Overlays**. **Keep this window on top** pins a popout above other apps.
-- **OBS dock** - copy a dock URL and add it in OBS under **View > Docks > Custom Browser Docks** to keep chat visible while you stream. The URL carries a token so OBS can load it without logging in.
+The settings menu has five tabs:
 
----
-
-## Settings tabs
-
-The Chat settings dialog has these tabs:
-
-- **Display** - badges, pronouns, timestamps, translation, highlights, emote extensions, trusted links, text size, clear-on-stream
-- **Events** - which event cards show, and their colors, per channel
-- **Moderation** - how deleted and banned messages appear
-- **Sending** - send as yourself or as a bot account
-- **Popouts & Overlays** - open chat or a single channel in its own window, the OBS chat dock, and the OBS chat overlay builder
+- **Display**: emote extensions, text size, badges, pronouns, timestamps, translation, first-time and mention highlights, trusted links.
+- **Events**: which event cards appear in chat per channel (Subs / Gifts, Bits / Cheers, Raids, Follows, Announcements, Super Chats, Channel Points, Other) and their colors, plus an option to expand gift-sub recipients into individual lines.
+- **Moderation**: whether deleted messages are struck through or removed entirely.
+- **Sending**: send as your account or a bot account.
+- **Popouts & Overlays**: popout windows, startup auto-open per channel, the OBS dock URL, the Chat Overlay page, and a chat connection reset.

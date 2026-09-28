@@ -1,112 +1,68 @@
 # Activity Feed
 
-The activity feed shows your stream events in real time. Use it to monitor what is happening and to check event data when building alert conditions.
+The activity feed shows stream events from every connected source in real time. Use it to monitor what is happening, replay events, and check event data when building alert conditions.
 
-Events come from whichever sources are active: Twitch directly through your login, plus Streamer.bot if you have it connected. When both deliver the same event, the feed shows one entry, not a duplicate. See [[Event-Sources|Event Sources]].
+![Activity feed](images/activity.png)
 
 ---
 
-## Streamer.bot connection
+## Event sources
 
-If you connect Streamer.bot, the feed also shows its events. It connects over a local WebSocket at `ws://127.0.0.1:8080` by default. To change the address, click the gear icon at the top right, enter the new address, then click **Reconnect**. The status indicator shows whether Streamer.bot is connected. Twitch events still appear whether or not Streamer.bot is connected.
+Events arrive from up to three places:
+
+- **Twitch**: native events from your Twitch login. Always active. TikTok LIVE and TreatStream events arrive here too when those connections are on.
+- **Streamer.bot**: optional, over a local WebSocket. Adds YouTube events and anything else your Streamer.bot connects to.
+- **LuckyBot Cloud**: optional, via a cloud token. Relays services such as Ko-fi, Streamlabs, StreamElements, Fourthwall, and custom WebSocket feeds.
+
+All can be active at once; duplicate copies of the same event are collapsed automatically. Connections are set up in **Settings > Connections**.
+
+The feed header shows the Streamer.bot connection state, a viewer-count pill (click to show or hide the number), an ad countdown during mid-rolls, a **Pop out** button for a separate window, and a **Copy OBS dock URL** button so the feed can run as a custom browser dock inside OBS. The popout has a **Keep this window on top** option.
 
 ---
 
 ## The event list
 
-Each row in the feed shows:
+Each row shows the event type as a colored badge, the viewer's name, a summary (tier, months, amount, message), and the arrival time. Click a row to expand the full payload as key/value pairs. Gift bombs fold their individual gifted subs into one row.
 
-- The service the event came from (Twitch, YouTube, etc.)
-- The event type as a colored badge (Follow, Sub, Raid, etc.)
-- The viewer's display name
-- A summary of the event details (tier, months, amount, message, etc.)
-- How long ago the event arrived (e.g. `3m ago`), refreshed automatically
-
-Click the chevron on the right of any row to expand it and see the full event data. All fields from the event payload are shown as key/value pairs. Nested objects are flattened with dot notation, for example `user.name`.
+**Mark all read** and **Clear history** live at the top of the feed. The feed keeps recent events between app restarts and pages older ones in batches of 200. Right-click a row to **Filter to this event** type temporarily.
 
 ---
 
 ## Tabs
 
-The tab bar at the top groups events by service (Twitch, YouTube, etc.). Click a tab to filter the feed to that service.
+The tab bar groups events by service (Twitch, YouTube, and so on), plus an **All** tab. Click the **+** button to add or remove service tabs.
 
-To add or remove service tabs, click the **+** button at the right end of the tab bar and check or uncheck the services you want.
+Right-click any service tab for:
 
----
-
-## Filtering event types
-
-Some event types are hidden by default because they are noisy and not usually useful (chat messages, viewer count updates, connection lifecycle events, etc.).
-
-Right-click any service tab to open a menu with a **Filter events** option. This opens a searchable list of event types for that service where you can toggle each one on or off. From here you can also select all, deselect all, or reset to defaults.
-
----
-
-## Customizing event display
-
-Each event type can be customized to show different information or use different colors. Click **Customize** on any expanded event row to enter edit mode.
-
-From there you can set:
-
-- **Label** - override the badge text for this event type
-- **User template** - a `{{fieldKey}}` template for the name column
-- **Meta template** - a `{{fieldKey}}` template for the summary column, or toggle individual fields on or off
-- **Badge color and background**
-- **User text color and size**
-- **Meta text color and size**
-
-Insert buttons next to each template input let you add field tokens at the cursor position.
-
-Click **Reset** to remove all customizations for that event type.
-
-Customizations are saved to your browser's local storage and persist between sessions.
+- **Filter events**: a searchable list of that service's event types. Toggle each on or off, or use select all, deselect all, and reset to defaults. Noisy types like chat messages and viewer-count updates are hidden by default.
+- **Remove tab**
 
 ---
 
 ## Replaying events
 
-Click **Replay** on any expanded event row to send that event through your overlays as if it had just arrived live. All overlays in your workspace will process the event, evaluate variant conditions, and queue any matching alerts.
+Click **Replay** on any event row to send that event through your overlays as if it had just arrived. Overlays evaluate variant conditions and queue matching alerts exactly like a live event.
 
-This is useful for testing alert configurations without waiting for a real event. The button label briefly changes to **Fired** to confirm the event was dispatched.
+---
+
+## Customizing event display
+
+Click **Customize** on any expanded event row to change how that event type renders:
+
+- **Label**: override the badge text.
+- **User template** and **Meta template**: `{{fieldKey}}` templates for the name and summary columns, with insert buttons for the available fields.
+- **Colors and sizes** for the badge, user text, and meta text.
+
+Click **Reset** to remove the customizations for that type. Customizations persist between sessions. A short walkthrough at the top of the page fires a demo Cheer event so you can try it.
 
 ---
 
 ## Alert queue controls
 
-Below the event feed there is an **Alert Queues** panel. This lets you monitor and control your alert queues without leaving the activity feed.
+The **Controls** panel monitors and controls playback without leaving the page. Its header shows how many alerts are playing and queued.
 
-Global controls (apply to all queues at once):
+Global controls: **Pause / Resume**, **Skip** (cut the current alert short on every queue), **Clear** (drop every queued alert), **Mute TTS / Unmute TTS**, and **Reload Overlays** (force every connected browser source to reload, which fixes a blank or errored overlay without touching OBS).
 
-- **Pause / Resume** - stops new alerts from playing across all queues. Events that arrive while paused stay in the queue.
-- **Skip** - cuts the currently playing alert short on every queue.
-- **Clear** - drops all queued alerts on every queue.
-- **Mute TTS / Unmute TTS** - silences or restores text-to-speech across all queues.
+Expand the panel for per-queue rows showing the queue name, blocking or non-blocking status, assigned overlays and whether each is currently loaded in OBS, the playing alert, and the waiting count, with the same pause, skip, clear, and mute controls per queue.
 
-Expand the panel with the arrow to see per-queue controls. Each row shows the queue name, blocking/non-blocking status, which overlays are assigned (and whether they are loaded in OBS), the currently playing alert, and how many are waiting. The same pause, skip, clear, and mute controls are available per queue.
-
----
-
-## OBS browser dock
-
-You can add the Activity Feed as a browser dock in OBS so it stays visible while you stream without taking up space in the main LuckyBot window.
-
-1. Open the Activity Feed in LuckyBot.
-2. Click the dock icon in the top right of the header.
-3. The dock URL is copied to your clipboard.
-4. In OBS, go to **View > Docks > Custom Browser Docks**, add a new dock, and paste the URL.
-
-The URL includes a token so OBS can load the feed without needing to log in. The feed in dock mode behaves identically to the pop-out window - same event list, same tabs, same connection.
-
-If you need to invalidate an existing dock URL (for example if you shared it accidentally), you can regenerate your token from the Activity Feed settings. The old URL will stop working immediately.
-
----
-
-## Pop-out window
-
-Click the pop-out icon in the header to open the feed in a separate Electron window. The pop-out includes the alert queue toolbar at the top so you can pause, skip, clear, and mute alerts without switching back to the main window.
-
----
-
-## Event storage
-
-The feed keeps the last 1000 events in local storage. They persist between app restarts.
+Below the controls, live bars appear for hype trains, polls, predictions, and outgoing raids while they are running.
