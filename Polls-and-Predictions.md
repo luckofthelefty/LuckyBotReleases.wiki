@@ -1,6 +1,6 @@
 # Polls, Predictions, and Thons
 
-The Engagement page holds polls, predictions, and thons.
+Polls, predictions, and thons on one page.
 
 ![Engagement page](images/engagement-polls.png)
 
