@@ -13,7 +13,8 @@ This is the default and needs nothing beyond your Twitch login. Every Twitch eve
 - Raids
 - Channel point redemptions
 - Watch streaks and mod anniversaries
-- Hype trains, polls, predictions, and charity campaigns
+- Hype trains (with the top cheerer, the top gifter, and the channels riding a shared train), polls, predictions, and charity campaigns
+- Sub upgrades (a gifted sub continued, Prime to paid, pay it forward), which play your Sub or Gift Sub alert when you have no alert of their own
 - Stream online and offline, and channel info updates
 - Chat messages and chat notifications
 
@@ -28,7 +29,7 @@ A few permissions are requested at login so the app can read these events and ac
 Two more services connect directly from [Settings](Settings) with no relay in between:
 
 - **TikTok LIVE**: chat, gifts, follows, subscribes, likes, and shares from a TikTok LIVE stream, through the free TikFinity Desktop app or a direct signed connection.
-- **TreatStream**: treats arrive complete, straight from your TreatStream account.
+- **TreatStream**: treats arrive complete, straight from your TreatStream account. While this connection is up, a treat that Streamer.bot also relays is ignored, so it counts once.
 
 ---
 
@@ -36,19 +37,30 @@ Two more services connect directly from [Settings](Settings) with no relay in be
 
 [Streamer.bot](https://streamer.bot) is a separate local app some streamers already run. It is optional. Every Twitch feature works without it. Add it only if you want one of these:
 
-- YouTube events
+- YouTube events: Super Chats, Super Stickers, memberships, membership gifts, and YouTube Gifts (Jewels)
+- Kick events
 - Non-Twitch sources such as tips routed through Streamer.bot
 - Using Streamer.bot as your event source if you already run it
 
 To enable it, open Streamer.bot and go to **Servers/Clients > WebSocket Server** and make sure it is running. Then set the address in LuckyBot under [Settings](Settings) > Connections if it differs from the default.
 
-When both Twitch and Streamer.bot deliver the same event, LuckyBot fires it once. Twitch's own feed wins, Streamer.bot is the fallback, so there are no duplicate alerts or cards. Existing Streamer.bot setups keep working exactly as before.
+When both Twitch and Streamer.bot deliver the same event, LuckyBot fires it once. Twitch's own feed wins, Streamer.bot is the fallback, so there are no duplicate alerts or cards. A gift bomb from both shows as one row in the activity feed. Existing Streamer.bot setups keep working exactly as before.
+
+### YouTube amounts
+
+YouTube events carry their real value, so thon rules and chatbot trigger amount ranges work on them:
+
+- Super Chats and Super Stickers count their dollar value.
+- Membership gifts count the number of gifts.
+- YouTube Gifts count their Jewels, and show in chat and the activity feed. They can set off alerts, chatbot commands, and thon rules.
+
+On Twitch, shared chat raids and resubs count viewers and months, and a Hype Train level-up counts the level reached.
 
 ---
 
 ## LuckyBot Cloud (optional)
 
-[LuckyBot Cloud](LuckyBot-Cloud) relays services that only speak webhooks or cloud sockets: Ko-fi, Streamlabs, StreamElements, Fourthwall, and custom WebSocket feeds. It also powers the mobile companion for watching chat and events from your phone. Connect it under [Settings](Settings) > Connections using a connection token.
+[LuckyBot Cloud](LuckyBot-Cloud) relays services that only speak webhooks or cloud sockets: Ko-fi, Streamlabs, StreamElements, Fourthwall, and custom WebSocket feeds. The relay comes with a subscription; a free account covers share links and chat and the activity feed in a browser. Connect it under [Settings](Settings) > Connections using a connection token.
 
 Cloud-relayed events reach overlays, the activity feed, chatbot event triggers, thons, and the tips goal.
 

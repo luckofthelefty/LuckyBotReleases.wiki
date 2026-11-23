@@ -7,6 +7,7 @@
 - [Alerts and Variants](Alerts-and-Variants)
 - [Visual Editor](Visual-Editor)
 - [Reactive Overlays](Reactive-Overlays)
+- [Avatar Overlays](Avatar-Overlays)
 - [Advanced Editor](Advanced-Editor)
 - [Widgets](Widgets)
 - [Goals and Charity](Goals-and-Charity)
@@ -30,4 +31,5 @@
 
 **Platform**
 - [LuckyBot Cloud](LuckyBot-Cloud)
+- [Home Assistant](Home-Assistant)
 - [Settings](Settings)

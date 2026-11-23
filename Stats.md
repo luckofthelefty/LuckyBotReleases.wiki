@@ -9,7 +9,7 @@ Live counts for followers, subscribers, gifted subs, bits, raids, raiders, and t
 - **Aggregates**: this week and this month (or a rolling 30 days), plus top cheerer, tipper, and gifter leaderboards and an editable all-time gifter board. An **All subs** card adds subscribers and gifted subs together.
 - **Labels**: the latest and recent contributor per type (latest follower, latest sub, latest cheerer, tipper, raider). Edit to override what overlays show.
 - **Goals**: a target and progress bar for followers, subs, bits, and tips, with a Reset Goals action.
-- **Settings**: reset buttons; **Aggregation timing** (calendar week and month, or a rolling 30 days); **Hold weekly/monthly resets until the stream ends** for streams that cross a boundary; and **Sub counting**.
+- **Settings**: reset buttons (each one asks "Reset the ... to zero?" before it clears anything); **Aggregation timing** (calendar week and month, or a rolling 30 days); **Hold weekly/monthly resets until the stream ends** for streams that cross a boundary; and **Sub counting**.
 
 ![Stats settings](images/stats-settings.png)
 
