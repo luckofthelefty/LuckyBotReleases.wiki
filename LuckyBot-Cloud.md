@@ -44,7 +44,7 @@ Cloud events show up alongside your native Twitch events, and reach overlays, th
 
 ## Share links
 
-A subscriber can share any overlay from the Overlays page: LuckyBot uploads it with its images, sounds, and video and gives back a link like `https://cloud.luckybot.app/share/...`. Anyone with the link and a cloud account (free is enough) can install it. Installing asks before it downloads anything, and the overlay then goes through the normal import review. See [Overlays](Overlays).
+A subscriber can share any overlay from the Overlays page: LuckyBot uploads it with its images, sounds, and video and gives back a link like `https://cloud.luckybot.app/share/...`. Anyone with the link and a cloud account (free is enough) can install it. Installing asks before it downloads anything, and the overlay then goes through the normal import review. Keys and tokens saved in an overlay's settings are left out of what is uploaded. See [Overlays](Overlays).
 
 ---
 
@@ -59,3 +59,9 @@ Pages that LuckyBot shows inside OBS (docks, decks, popouts, and the chat browse
 ## The local Deck
 
 Separately from the cloud, each overlay has a local Deck: a small always-on-top window on your own PC with one button per alert and pause, skip, and clear for the overlay's queue. This needs no cloud connection and is handy on a second monitor. See [Alerts and Variants](Alerts-and-Variants#the-deck).
+
+---
+
+## Terms and privacy
+
+Signing in to LuckyBot Cloud means agreeing to the [Terms of Service](https://luckybot.app/terms.html). The [Privacy Policy](https://luckybot.app/privacy.html) says what the cloud keeps, for how long, and how to have your account deleted.

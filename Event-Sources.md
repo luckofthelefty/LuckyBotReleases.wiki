@@ -28,7 +28,7 @@ A few permissions are requested at login so the app can read these events and ac
 
 Two more services connect directly from [Settings](Settings) with no relay in between:
 
-- **TikTok LIVE**: chat, gifts, follows, subscribes, likes, and shares from a TikTok LIVE stream, through the free TikFinity Desktop app or a direct signed connection.
+- **TikTok LIVE**: chat, gifts, follows, subscribes, likes, and shares from a TikTok LIVE stream, through the free TikFinity Desktop app.
 - **TreatStream**: treats arrive complete, straight from your TreatStream account. While this connection is up, a treat that Streamer.bot also relays is ignored, so it counts once.
 
 ---
