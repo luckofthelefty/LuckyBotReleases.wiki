@@ -25,6 +25,7 @@
 - [Polls, Predictions, and Thons](Polls-and-Predictions)
 - [Channel Points](Channel-Points)
 - [Moderation](Moderation)
+- [Mod Chat](Mod-Chat)
 - [OBS Control](OBS-Control)
 - [Video Manager](Video-Manager)
 - [Closed Captions](Captions)
