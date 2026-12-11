@@ -72,8 +72,15 @@ Pick the channel your mods use from the list. Mod chat switches on as soon as yo
 A channel the bot cannot use is greyed out and says "the bot is not in this channel". That is normal for a private channel. To let the bot in:
 
 1. In Discord, open the channel's settings (the gear beside its name) and go to **Permissions**.
-2. Click **Add members or roles** and choose your bot.
-3. Go back to LuckyBot. The channel becomes choosable a few seconds later.
+2. Click **Add members or roles** and type the first letters of your bot's name. It is listed under **Roles**, with the bot's name. Tick it.
+
+   ![Add members or roles, with the bot found under Roles](images/mod-chat-10-find-the-bot.png)
+
+3. The bot shows in the box at the top. Click **Done**.
+
+   ![The bot chosen in the Add members or roles box](images/mod-chat-11-bot-added.png)
+
+4. Go back to LuckyBot. The channel becomes choosable a few seconds later.
 
 ---
 
