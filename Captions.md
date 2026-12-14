@@ -19,10 +19,24 @@ To get started:
 - **Speech engine**:
   - **Accurate, with punctuation (Phonon-2)** is the default. It writes punctuation and capitals. The model is about 165 MB and downloads once, the first time you start captions; after that it works offline. On the first start it also times your graphics card, so give it a minute. The page then says what it is running on, for example "Running on your graphics card (..., 69x realtime)".
   - **Basic, for a slower PC** is the earlier engine, with a 40 MB model and no punctuation. If your PC runs the accurate engine too slowly to keep up with speech, the page says so and suggests switching to Basic.
+- **Background noise** (accurate engine only): what happens to the sounds between your words. See below.
 - **Start captions automatically when LuckyBot opens**.
 - A preview box shows each line as it is heard.
 
 Captions keep running when you switch pages, minimize LuckyBot, or put other windows in front of it.
+
+#### Background noise
+
+A speech engine writes the likeliest words for whatever it hears, so a breath after a sentence, key presses, a fan, or a hand on the microphone used to come out as "Yeah" or "Okay". Your microphone now passes through a speech gate that only lets a voice through, so noise is no longer written as words. **Background noise** sets how strict it is:
+
+- **Ignore it (recommended)**: only a voice is captioned. Room noise, breathing, key presses, and clicks are left out. This is the default.
+- **Ignore more**: for a loud keyboard or a noisy room. Very quiet speech may be missed.
+- **Ignore quiet noise only**: for whispering. Anything loud enough is captioned, a breath included.
+- **Caption everything**: every sound goes to the speech engine, which may write words for noise.
+
+The choice is remembered per PC. A desk or microphone stand that rings at the pitch of a voice can still get through now and then.
+
+Sentences also no longer start with a stray "Yeah" or "Okay". The first guess at a sentence waits a moment until the next words back it up, so the first words of a sentence show about half a second later than they used to.
 
 Feed it just your voice, without game audio mixed in, for the most accurate captions. To caption a game or another person's audio, pick a virtual audio cable as the input.
 

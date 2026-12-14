@@ -14,7 +14,8 @@ This is the default and needs nothing beyond your Twitch login. Every Twitch eve
 - Channel point redemptions
 - Watch streaks and mod anniversaries
 - Hype trains (with the top cheerer, the top gifter, and the channels riding a shared train), polls, predictions, and charity campaigns
-- Sub upgrades (a gifted sub continued, Prime to paid, pay it forward), which play your Sub or Gift Sub alert when you have no alert of their own
+- Sub upgrades (a gifted sub continued, Prime to paid), which play your Sub alert when you have no alert of their own. A pay it forward arrives as a notice and as the gift itself: the gift plays your gift sub alert once, and the notice plays only an alert made for pay it forward
+- The goals you set on Twitch (follower, subscriber, and Bits goals): when one begins, moves, ends, and the moment it is reached. See [Goals and Charity](Goals-and-Charity)
 - Stream online and offline, and channel info updates
 - Chat messages and chat notifications
 
@@ -26,9 +27,10 @@ A few permissions are requested at login so the app can read these events and ac
 
 ## Other direct connections
 
-Two more services connect directly from [Settings](Settings) with no relay in between:
+Three more services connect directly from [Settings](Settings) with no relay in between:
 
 - **TikTok LIVE**: chat, gifts, follows, subscribes, likes, and shares from a TikTok LIVE stream, through the free TikFinity Desktop app.
+- **StreamElements**: tips and other StreamElements events, with the Live events switch under Settings > Connections > StreamElements. It is off until you turn it on, and uses the same StreamElements sign-in the importer does.
 - **TreatStream**: treats arrive complete, straight from your TreatStream account. While this connection is up, a treat that Streamer.bot also relays is ignored, so it counts once.
 
 ---
@@ -70,7 +72,7 @@ Cloud-relayed events reach overlays, the activity feed, chatbot event triggers, 
 
 When you pick the event type for an alert, a variant, a reaction, or a chatbot event trigger, the event picker has three tabs:
 
-- **Twitch**: events from your Twitch login, plus TikTok LIVE and TreatStream when connected
+- **Twitch**: events from your Twitch login, plus TikTok LIVE, StreamElements, and TreatStream when connected
 - **Streamer.bot**: events from a connected Streamer.bot
 - **Cloud**: events from LuckyBot Cloud
 
