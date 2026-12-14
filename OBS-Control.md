@@ -20,6 +20,7 @@ If OBS cannot be reached, the page says so and links to Settings. The message in
 
 Turn on the **Studio mode** switch and the page shows **Preview** and **Program** side by side, the same as OBS does. The switch turns studio mode on in OBS itself.
 
+![OBS page in studio mode](images/obs-studio-mode.png)
 
 - Click a scene to put it in Preview (tagged PREVIEW), then press **Transition** to send it live. Double-click a scene to send it live straight away.
 - **Quick transitions** under the Transition button send Preview live with a different transition once, such as Cut or a short or long Fade, then go back to your usual one.

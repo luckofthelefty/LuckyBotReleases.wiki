@@ -75,6 +75,7 @@ Shapes have a stroke color, width, and style (solid, dashed, dotted), a fill tha
 
 A Visualizer layer draws sound as it plays. It is in the **+ Add** menu of static, reactive, and avatar overlays, and its settings are in the **Content** tab.
 
+![A Visualizer layer and its settings](images/visual-editor-visualizer.png)
 
 - **Style**: **Spectrum bars** (bars with falling caps), **LED meter** (columns of lights), or **Oscilloscope** (a single line, the shape of the sound).
 - **Bars** and **Gap between bars** for bars and the LED meter, **Lights per bar** for the LED meter, and **Line width** for the oscilloscope.
@@ -174,6 +175,7 @@ While a trimmed layer is selected it shows whole, with the trimmed part dimmed a
 
 Image, GIF, video, and audio layers take files from your PC, a pick from the [media library](Media-Library), or a link. Drop files on the layer's Content tab or click to browse.
 
+![A sound layer with three files, the second one open](images/visual-editor-sound-files.png)
 
 **Several files in one layer.** A layer can hold up to 100 files, and the alert uses one of them each time it plays. A different rescue cat on every donation, for example. Add them with **Add pictures** (or sounds, videos, GIFs), **From library**, or **Add a link**. With more than one file, **Which one shows** (or **plays**) picks how:
 

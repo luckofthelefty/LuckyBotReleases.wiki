@@ -4,6 +4,7 @@ An avatar overlay is a character that talks when you talk, often called a PNGTub
 
 An avatar is also a [reactive overlay](Reactive-Overlays), so it can have an idle animation, Motion, and its own reaction for follows, subs, raids, and any other event.
 
+![An avatar in the editor, with the AVATAR bar above the canvas](images/avatar-editor.png)
 
 ---
 
@@ -17,6 +18,7 @@ Click **+ New Overlay**, open the **Avatar** tab, pick **Avatar**, name it, and 
 
 The **AVATAR** bar sits above the canvas. Click **Add pictures** to start.
 
+![The Add avatar pictures window with two pictures chosen](images/avatar-add-pictures.png)
 
 A talking avatar needs two pictures: one with the mouth closed and one with it open. The rest are optional. The slots are in two rows. The **Eyes open** row has:
 
@@ -69,6 +71,7 @@ A layer hidden by the current state still shows, dimmed, while it is selected, s
 
 Click **Voice settings** in the AVATAR bar. Changes are kept when you click **Save** in the top bar.
 
+![Voice settings with the level meter](images/avatar-voice-settings.png)
 
 ### Where the voice comes from
 

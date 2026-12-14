@@ -30,6 +30,7 @@ Deleting anything saved on this page (a command, timer, counter, walk on, quote,
 
 ![Import from another bot](images/chatbot-import-chooser.png)
 
+
 | Bot | What you provide | What comes over |
 |---|---|---|
 | **Firebot** | A Firebot v5 backup .zip (Settings > Backups > Backup Now) | Commands, channel point rewards, event commands, timers, counters, extra currencies, quotes, banned words, currency balances. Media copies in automatically when you import on the PC that runs Firebot. |
@@ -100,6 +101,8 @@ The Scheduled tab has two sections: **At a set time**, for things that go out at
 
 ### At a set time
 
+![Scheduled tab](images/chatbot-scheduled.png)
+
 Send something at a time of day, by the clock on your PC. Click **Add** and fill in:
 
 - **What**: **Chat message**, **Announcement** (a highlighted Twitch announcement, with a color), **Reminder only I see**, or **Run a command**.
@@ -163,6 +166,8 @@ Each queue's row has a switch that opens and closes it, **Next** to call up the 
 - **Skip** lets the viewer behind them go first. The skipped viewer stays in line, one place back.
 - **Remove** takes them out of the line.
 
+![Queues tab](images/chatbot-queues.png)
+
 In **Edit**, **Also tag who is next in line** makes the call-up message tag two viewers: the one who is up, and the one who is now first in line, so they can get ready. Edit also has the name, the command word, a maximum size, and **Clear**.
 
 For drawing a winner from chat, see [Giveaways and Raffles](Giveaways-and-Raffles).
@@ -174,6 +179,7 @@ For drawing a winner from chat, see [Giveaways and Raffles](Giveaways-and-Raffle
 Viewers earn points for being active in chat, and commands can cost points. Off by default: only turn it on if StreamElements or Streamer.bot loyalty is not already doing this, so viewers are not served twice.
 
 ![Currency tab](images/chatbot-currency.png)
+
 
 Set a currency name, a balance command (`!points` by default), how much viewers earn and how often, whether earning happens while you are offline (**Earn while offline**), and bonus amounts for subs, VIPs, and mods. Everyone in chat, lurkers included, earns each interval; bonuses stack on top. Set to online only, nobody is paid while the stream is offline. You and the bot accounts listed under Watch time are never paid. Set a **Price** on any command to charge for it. Advanced overlays can read and move currency too, for games that pay out.
 
@@ -201,17 +207,18 @@ Search and edit individual viewer balances for the main currency or any extra cu
 
 ## Games
 
-### Casino games
+### Betting games
 
 Chat games played with your currency: **Slots** (three reels, pairs pay a little, triples pay big), **Roulette** (double or nothing on a configurable win chance), and **Heist** (a join window opens, the crew rolls together, survivors multiply their bet). Off by default: turn on only if another bot is not already running chat games, so nothing replies twice.
 
 Bets come out before the roll and wins pay back in, so the house edge is whatever the odds say. Viewers can bet a number or "all". Solo games have a per-viewer cooldown to keep chat readable. Requires Currency to be turned on.
 
-### Minigames
+### Raffles and guessing games
 
 Session games you build yourself: ghost guessing, raffles, closest-number, trivia lists. A round opens, viewers enter, entries close, winners are announced. Off by default.
 
 ![Minigames builder](images/chatbot-minigames.png)
+
 
 For a giveaway or a ticket raffle with its own page and overlay, see [Giveaways and Raffles](Giveaways-and-Raffles).
 

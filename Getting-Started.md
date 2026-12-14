@@ -55,6 +55,7 @@ Click **Edit Home**. Every tile gets a bar with its name and five buttons.
 
 Changes are kept as you make them, on this PC. Click **Done** when you are finished.
 
+![Home in Edit Home mode](images/home-edit.png)
 
 The tiles you can add:
 

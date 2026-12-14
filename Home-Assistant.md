@@ -4,6 +4,7 @@ Connect your own [Home Assistant](https://www.home-assistant.io) and your stream
 
 The **Home Assistant** page is in the sidebar under Live. It has four tabs: **Home**, **Automations**, **Devices**, and **Connection**.
 
+![Home Assistant page, Home tab](images/home-assistant-home.png)
 
 ---
 
@@ -41,6 +42,8 @@ Every device LuckyBot can control, with a search box and a filter per kind (Ligh
 
 - **Show on Home**: whether it gets a tile on the Home tab. Lights, scenes, scripts, and fans show by default.
 - **Viewers can control**: whether a viewer's typed value may pick this device (see below).
+
+![Home Assistant page, Devices tab](images/home-assistant-devices.png)
 
 ---
 

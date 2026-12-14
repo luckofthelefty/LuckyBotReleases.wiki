@@ -53,6 +53,8 @@ To track a count toward a target with a progress bar, open **More > Advanced wid
 - The goal's variable name is generated automatically (for example `streamSubs`), with `{{streamSubs}}`, `{{streamSubsTarget}}`, and `{{streamSubsPct}}` tokens. A Rename button is there if you want your own name.
 - **+ Add label & bar to canvas** drops a ready-made styled label and a bound progress bar in one click. A goal with no target offers **+ Add label to canvas** instead.
 
+![Advanced widget setup with one goal](images/widget-advanced-setup.png)
+
 Progress bar layers bind to a goal through the Counter dropdown in their properties, and fill as the count approaches the target. The same dropdown offers your Twitch goals and a charity campaign.
 
 ---
@@ -82,6 +84,8 @@ The bar moves the moment a donation is made. While no campaign or goal is runnin
 ## Testing a widget
 
 Widget editors have a **Simulate** menu instead of Test: Follow, Sub, Gift Sub, Gift Bomb, Resub, Cheer, Raid, and Go Live (which resets the session). A simulated event moves the widget for a few seconds so you can see it react, then the real numbers come back. Nothing is counted or saved.
+
+![The Simulate menu in a widget editor](images/widget-simulate-menu.png)
 
 ---
 

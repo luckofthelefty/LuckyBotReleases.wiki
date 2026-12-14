@@ -36,6 +36,8 @@ When someone is banned or timed out on your channel, your chat window, pop-out, 
 
 Two rows under **Chat settings > Events** switch them on and off and set their colors: **Bans and timeouts** and **Other moderation**. Both start switched on, and both can be set per channel. Channels you moderate file their moderation lines under the same two rows.
 
+![Chat settings, Events tab](images/chat-settings-events.png)
+
 These lines are for you only. They are never drawn on the chat overlay in OBS.
 
 Twitch needs two newer permissions for the full list. If you signed in to LuckyBot before this was added, you get bans and timeouts only, still with the reason. Sign out of LuckyBot and sign in with Twitch again to get the rest.
@@ -59,6 +61,7 @@ Some cards are private notes from LuckyBot to you: a reminder set for a time of 
 
 Chatters without a paint keep their Twitch color. On the OBS overlay a painted name gets a dark edge so it stays readable over gameplay.
 
+![Chat settings, Display tab: Emote Extensions](images/chat-settings-display.png)
 
 ---
 

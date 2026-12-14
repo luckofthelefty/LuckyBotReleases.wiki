@@ -8,7 +8,7 @@ The media library (**Media** in the sidebar) is where you manage the images, vid
 
 ## Adding files
 
-Click **Add Files** to open a file picker, or drag and drop files directly onto the library grid. LuckyBot serves the files itself, so overlays can load them in OBS.
+Click **Add Files** (in a browser the button reads **Upload**) to open a file picker, or drag and drop files directly onto the library grid. LuckyBot serves the files itself, so overlays can load them in OBS.
 
 A file you pick in the LuckyBot app is not copied. LuckyBot uses it from where it is on your PC, so keep it there. If its folder is moved or renamed, see [Files that were moved](#files-that-were-moved). Only a file uploaded from a web browser is copied into LuckyBot's own folder.
 

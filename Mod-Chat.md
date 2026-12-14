@@ -6,6 +6,7 @@ The **Mod chat** page is in the sidebar under Live. The chat is on the left and 
 
 Discord carries every message. Nothing goes through LuckyBot Cloud, and a mod chat message is never shown on an overlay.
 
+![Mod chat, connected](images/mod-chat.png)
 
 ---
 

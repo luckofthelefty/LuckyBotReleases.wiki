@@ -92,6 +92,7 @@ Click a card to open the overlay's page with its alert list. See [Alerts and Var
 
 Groups sort a long list of overlays into sections, such as one per game or one per scene. A group is only a label on the overlay: it changes nothing about how the overlay works, and filing an overlay never reloads its page in OBS.
 
+![Overlays page with groups](images/overlays-groups.png)
 
 - **Put an overlay in a group**: click the folder button on its card. The **Put in a group** menu lists your groups. To start a new one, type a name in **New group name** and click **Add**. You can also drag a card onto a group's heading.
 - **Take it out**: open the same menu and choose **Take out of** with the group's name, or drag the card onto **Not in a group**.
@@ -131,6 +132,7 @@ Any overlay can be shared with a link that installs it, images, sounds and video
 
 Connect the account in **Settings**, under **Connections**, **LuckyBot Cloud**.
 
+![Share dialog for an overlay that is already shared](images/overlays-share.png)
 
 ### Sharing an overlay
 

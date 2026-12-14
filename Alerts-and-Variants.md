@@ -18,6 +18,7 @@ Click **+ New**, type a name, and press Enter. The alert editor opens.
 
 The strip across the top of the editor sums up the alert as **When**, **Only if**, and **Do**: its events, any event conditions (or, for a variant, its condition), and what it shows, plays, reads aloud, and posts, plus how it joins the queue and which alert it chains to. Click a chip to open the setting that changes it.
 
+![The alert editor with the When, Only if and Do strip](images/alert-editor-strip.png)
 
 The alert's own settings are on the **Alert** tab, the last of the five tabs on the editor's right panel. The other four (Content, Layout, Animation, Effects) are about the layer you have selected. See [Visual Editor](Visual-Editor). The Alert tab has four tabs of its own:
 

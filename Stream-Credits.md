@@ -6,6 +6,7 @@ LuckyBot keeps the list for you all stream. You put the overlay in your ending s
 
 It is made from the **Stream Credits** template, under the Advanced tab of the New Overlay browser on the Overlays page.
 
+![Stream Credits rolling, with the Moderators, VIPs and New Subscribers sections](images/stream-credits-rolling.png)
 
 ---
 

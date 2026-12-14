@@ -2,6 +2,8 @@
 
 Browse your VODs and clips.
 
+![Video Manager, VODs](images/video-manager-vods.png)
+
 ![Video Manager](images/video-manager-clips.png)
 
 - **VODs**: browse past broadcasts by date range. **Create Clip** on a VOD opens the clip editor.
@@ -19,6 +21,7 @@ The clip editor shows the VOD's player, the VOD timeline with your stream marker
 
 LuckyBot keeps a record of each stream it is open for, and the clip editor draws that record against the VOD so you can find the good parts without scrubbing.
 
+![The clip editor with the event timeline](images/clip-editor-timeline.png)
 
 - A graph sits under the VOD track and scrolls and zooms with it: chat activity as a filled area, your viewer count as a line, a dot for each event, and a numbered badge for each chat spike.
 - A list of the stream's moments sits beside the player, each with its time: chat spikes, gift subs, subs, bits, raids, tips, follows, channel point rewards, and title and category changes. A chip for each kind shows or hides it. Follows and rewards start hidden.

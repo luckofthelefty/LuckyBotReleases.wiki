@@ -66,6 +66,7 @@ The status line says which Home Assistant it reached and its version. **Test** c
 
 See [Home Assistant](Home-Assistant) for the Home Assistant page and the command step.
 
+![Home Assistant connection](images/settings-homeassistant.png)
 
 ### Spotify
 
@@ -162,6 +163,7 @@ The built-in voices make the speech on your own PC, so there is nothing to sign 
 3. Pick a **Voice**. There are ten: Female 1 to Female 5 and Male 1 to Male 5.
 4. Click **Save**, then **Test** to hear it.
 
+![Audio settings with Built-in voices chosen](images/settings-audio-built-in.png)
 
 Things to know:
 
@@ -182,7 +184,7 @@ Click **Save** to apply changes, or **Test** to hear a short sample with the cur
 
 ## Appearance
 
-Click a theme card to change the dashboard color theme: Ember (default), Violet, Ocean, Forest, Rose, or Slate. The change applies immediately, and every color in the dashboard follows it.
+Click a theme to change the dashboard color theme: Ember (default), Violet, Ocean, Forest, Rose, or Slate. The change applies immediately, and every color in the dashboard follows it.
 
 ![Appearance themes](images/settings-appearance.png)
 

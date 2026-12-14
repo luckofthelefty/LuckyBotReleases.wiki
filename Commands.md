@@ -81,6 +81,7 @@ The scene OBS is showing is also a value, `$(obsscene)`, with `$(obsstreaming)` 
 
 ## Blueprint
 
+![Blueprint with a Branch step](images/chatbot-blueprint.png)
 
 The Blueprint shows a command as boxes joined by wires, running left to right:
 

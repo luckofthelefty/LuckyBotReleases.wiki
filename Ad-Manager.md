@@ -4,6 +4,7 @@ LuckyBot can run your ad breaks for you. You say how many minutes of ads an hour
 
 The **Ad Manager** page is in the sidebar under Live. It is off until you switch it on with the switch at the top right of the page.
 
+![Ad Manager while live](images/ad-manager.png)
 
 ---
 
@@ -123,6 +124,8 @@ With "Only enough to keep pre-rolls off", breaks are placed as the stream goes, 
 ## Profiles
 
 A profile is a different set of ad settings for a kind of stream. Profiles are the tabs across the top of the page: **Default**, one for each profile, and **New profile**. Click a tab to see and change that profile's settings.
+
+![A profile's Used when tab](images/ad-manager-profile.png)
 
 - A new profile starts as a copy of Default. It has its own schedule, first break delay, what a break waits for, OBS scenes and chat lines. The main switch is shared.
 - The **Used when** tab says which streams the profile is for: the category contains a word, the title contains a word, there are fewer than a number of viewers, or the stream has been live for more than a number of minutes. Commas separate words, and any one of them is enough. Everything you fill in has to fit. A box left empty is not asked.

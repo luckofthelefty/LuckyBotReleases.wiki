@@ -46,6 +46,7 @@ The speech model is Phonon-2 by Fermion Research (CC BY 4.0), built on NVIDIA Pa
 
 The captions overlay is set up on this tab. It does not need the New Overlay picker or the code editor.
 
+![Captions, Overlay tab](images/captions-overlay.png)
 
 1. Press **Make the captions overlay**.
 2. Under **Add it to OBS**, press **Copy** and paste the address into an OBS Browser Source, set to the width and height the tab shows.
@@ -69,6 +70,7 @@ If you already had a Closed Captions overlay, the tab finds it and keeps its add
 
 Filters run before anything reaches your overlay or your saved transcripts. Changes save by themselves.
 
+![Captions, Filters tab](images/captions-filters.png)
 
 - **Slurs**: always hidden. Choose **Remove the word** (the default) or **Show \*\*\* instead**. **Your names** lists names to protect: speech engines sometimes hear a name as a slur, and when a hidden word sounds like one of these names the captions write the name instead.
 - **Other words**: five groups, each set to **Leave in**, **Stars**, or **Remove**:
@@ -92,6 +94,7 @@ Word lists adapted from the List of Dirty, Naughty, Obscene, and Otherwise Bad W
 
 Invite up to 3 people to caption their own microphone onto your captions, for example co-streamers or a podcast guest.
 
+![Captions, Guests tab](images/captions-guests.png)
 
 - Press **Make an invite link** and send the link with **Copy**.
 - A guest opens the link in Chrome or Edge on a computer. They need no account and nothing to install. The speech engine runs on their computer (the first start downloads the same 165 MB model there), and only the caption text is sent.
@@ -106,6 +109,7 @@ Inviting guests needs a paid LuckyBot Cloud account connected in Settings, becau
 
 Captions are saved as one transcript per stream. Transcripts stay on your PC.
 
+![Captions, Transcripts tab](images/captions-transcripts.png)
 
 - **Save a transcript while captions are running** turns saving on or off. A transcript starts with your first finished line.
 - Each transcript has subs, raids, cheers, tips, redeems, game and title changes, stream markers, clips, and chat activity on the same timeline as your words. **Show stream events** hides or shows them.

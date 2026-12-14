@@ -42,6 +42,7 @@ Under each event, chips show what it set off in LuckyBot: the alert it played (o
 
 The lightning button in the header turns the chips on and off. Each window remembers the choice.
 
+![Set-off chips under two feed rows](images/activity-set-off.png)
 
 ---
 

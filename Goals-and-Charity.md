@@ -27,6 +27,8 @@ For a goal that also adds time or points to a subathon, see [Thons](Thons).
 
 The **Charity** tab of the New Overlay browser is for a campaign you run with Twitch's own Charity tool. It has three ready-made overlays. They read your campaign from Twitch, so there is nothing to connect, and they move the moment a donation is made.
 
+![The Charity tab of the New Overlay browser](images/overlays-template-charity.png)
+
 ### Charity Alerts
 
 An alert overlay with the donation alert already made. It plays when someone donates to your campaign, and comes with two example tiers, one for $25 or more and one for $100 or more. Add your own sounds and images, and change or remove the tiers.
@@ -45,6 +47,8 @@ A widget overlay in four pieces:
 - **Recent donations**
 
 Each piece is its own canvas of ordinary layers, so you can switch it off, move it or restyle it in the editor.
+
+![The Charity Bar header in the editor, with sample values](images/charity-bar-editor.png)
 
 ### Charity Goal
 
@@ -99,6 +103,8 @@ Goals need a Twitch permission that older sign-ins do not have. If you signed in
 ### A goal bar in one click
 
 New Overlay, **Widget** tab, **Twitch Goal**: the goal's description, how far along it is and a progress bar. It follows whichever goal you are running.
+
+![The Twitch Goal widget in the editor, with sample values](images/twitch-goal-widget.png)
 
 ### Variables for any text or bar
 
