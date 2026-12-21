@@ -38,4 +38,5 @@
 **Platform**
 - [LuckyBot Cloud](LuckyBot-Cloud)
 - [Home Assistant](Home-Assistant)
+- [Stream Deck](Stream-Deck)
 - [Settings](Settings)
