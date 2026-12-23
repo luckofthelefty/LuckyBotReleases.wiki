@@ -39,4 +39,5 @@
 - [LuckyBot Cloud](LuckyBot-Cloud)
 - [Home Assistant](Home-Assistant)
 - [Stream Deck](Stream-Deck)
+- [Stream Bingo](Stream-Bingo)
 - [Settings](Settings)
